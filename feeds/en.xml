@@ -1,52 +1,93 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
-<channel><title>Jorge Lucena Realtor - Blog</title><link>https://www.jorgelucenarealtor.com/blog</link><description>Jorge Lucena Realtor - Blog</description><language>en</language><lastBuildDate>Wed, 02 Dec 2026 15:50:00 +0000</lastBuildDate><atom:link href="https://jorge-real-estate-blog-feed.pages.dev/feeds/en.xml" rel="self" type="application/rss+xml"/>
-<item><title>Amendment 3 Homestead Exemption: Volusia Home Buyer Guide</title><link>https://www.jorgelucenarealtor.com/blog/amendment-3-homestead-exemption-volusia-home-buyer-guide</link><guid isPermaLink="false">en-2026-12-02-amendment-3-homestead</guid><pubDate>Wed, 02 Dec 2026 13:00:00 +0000</pubDate><dc:creator>Jorge Lucena</dc:creator><category>Daytona Beach Realtor</category><description>Florida's Amendment 3 raises the homestead exemption in 2027. See what Volusia County buyers should know about dates, filing and reassessment.</description><content:encoded><![CDATA[<p><img src="https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-02-amendment-3-homestead-featured.jpg" alt="Line illustration of a house with the title Amendment 3 and your Volusia home purchase" style="max-width:100%;height:auto;display:block;"></p>
-<p>Florida voters approved Amendment 3 on November 3, 2026, and it changes the property tax math for anyone buying a primary residence in Volusia County. The larger homestead exemption starts January 1, 2027, so the timing of your purchase and the way you file now matter more than they did a month ago. Here is what the state and the county have published so far, and what to do with it.</p>
+<rss version="2.0"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Jorge Lucena Realtor — English Blog</title>
+    <link>https://www.jorgelucenarealtor.com/blog</link>
+    <description>Real estate tips, market updates and home-buying guides for Volusia County, Florida from Jorge Lucena, LPT Realty.</description>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 02 Dec 2026 20:37:00 +0000</lastBuildDate>
+    <atom:link href="https://jorge-real-estate-blog-feed.pages.dev/feeds/en.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Flood Zones and Home Insurance in Volusia County: What Every Buyer Must Know</title>
+    <link>https://www.jorgelucenarealtor.com/blog/flood-zones-home-insurance-volusia-county-buyer-guide</link>
+    <description>FEMA flood zones, the new Florida Citizens Insurance mandate, and what every Volusia County buyer should check before making an offer.</description>
+    <pubDate>Wed, 02 Dec 2026 20:37:00 +0000</pubDate>
+    <guid isPermaLink="false">en-2026-12-02-flood-zones-volusia</guid>
+    <category>Daytona Beach Realtor</category>
+    <enclosure url="https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-02-flood-zones-volusia-featured.jpg" length="150000" type="image/jpeg"/>
+    <content:encoded><![CDATA[<p><img src="https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-02-flood-zones-volusia-featured.jpg" alt="Editorial illustration of a Florida home with FEMA flood zone map overlay and the text Flood Zones: What Volusia Buyers Must Know" style="max-width:100%;height:auto;display:block;"></p>
 
-<h2>What Amendment 3 changes</h2>
-<p>According to the Florida Department of Revenue's <a href="https://floridarevenue.com/property/Documents/PTO_BUL_26-21.pdf">Property Tax Oversight bulletin PTO 26-21</a> (November 5, 2026), the amendment:</p>
+<p>Flood zone designation is one of the first things to check before you make an offer on a home in Volusia County — and one of the most commonly overlooked. The zone your property sits in determines whether flood insurance is required, what it costs, and how lenders treat your application. Here is what the official sources say and what it means for your purchase.</p>
+
+<h2>Every property in Volusia County is in a flood zone</h2>
+<p>Volusia County's official flood risk page states it plainly: every property in the county is located within a flood zone as designated by FEMA. The county has no authority to change those designations. The zones that matter most to home buyers are:</p>
 <ul>
-<li><strong>Raises the homestead exemption for non-school taxes</strong> to assessed value up to $150,000 in 2027 and up to $250,000 in 2028, then adjusts it for inflation.</li>
-<li><strong>Keeps the $25,000 school-tax exemption.</strong> The larger exemption does not apply to school district levies.</li>
-<li><strong>Lowers the annual assessment cap for non-homestead property</strong> from 10% to 5%. That covers second homes and rentals.</li>
-<li><strong>Takes effect January 1, 2027</strong> and first applies to the 2027 tax roll.</li>
+<li><strong>Zone X (unshaded):</strong> Minimal risk. Flood insurance is not required by most lenders, but the county and FEMA both recommend it. NFIP policies in this zone typically run $400–$800 per year for a single-family home in Volusia County.</li>
+<li><strong>Zone X (shaded):</strong> Moderate risk. Same optional status, but slightly higher typical premiums of $500–$900 per year.</li>
+<li><strong>Zone AE:</strong> High risk — 1% annual chance of flooding. Flood insurance is <em>required</em> if you use a federally backed mortgage. Typical annual cost in Volusia: $1,000–$3,500, depending on your property's elevation relative to Base Flood Elevation (BFE).</li>
+<li><strong>Zone VE:</strong> Coastal high hazard with wave action. Required for mortgaged properties and among the most expensive: $2,000–$6,000+ per year.</li>
 </ul>
-<p>Before the vote, the Volusia County Property Appraiser listed the standard exemption as $25,000 plus an additional exemption of up to $26,411 on non-school levies. A bigger exemption lowers the taxable value of your home. It does not erase your bill: school taxes, special assessments and non-ad-valorem charges still apply.</p>
-<p><img src="https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-02-amendment-3-homestead-chart.jpg" alt="Bar graphic of the non-school homestead exemption: $51,411 in 2026, $150,000 in 2027, $250,000 in 2028" style="max-width:100%;height:auto;display:block;"></p>
+<p>High-risk areas in Volusia include Daytona Beach Shores, parts of New Smyrna Beach beachside, Ponce Inlet, and properties along the Intracoastal Waterway and inland rivers. Port Orange, Edgewater, and Daytona Beach mainland have large areas of Zone X, which makes them popular with buyers managing insurance budgets.</p>
 
-<h2>Tip 1: Look at the residency date before you set a closing date</h2>
-<p>The Department of Revenue bulletin says people who are not Florida residents as of December 31, 2026 receive a $25,000 school exemption and an exemption of up to $50,000 for non-school taxes when they first qualify. Their eligibility for the increased exemption begins with the fifth year of exemption.</p>
-<p>Law firms and brokerages have read this to mean the test is permanent Florida residency on December 31, not owning a home by then. That reading has not been tested, and some commentators expect it to be challenged, so treat it as general information. If you are relocating, ask the Property Appraiser and a Florida tax professional how your situation is treated before you plan around it.</p>
+<p><img src="https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-02-flood-zones-volusia-zones.jpg" alt="Bar chart comparing annual flood insurance cost by zone in Volusia County: Zone X 400-800, Zone AE 1000-3500, Zone VE 2000-6000+" style="max-width:100%;height:auto;display:block;"></p>
 
-<h2>Tip 2: To get a 2027 exemption, you must own and live in the home by January 1</h2>
-<p>The Volusia County Property Appraiser states that applicants must own and occupy the home as their permanent residence before January 1, and that applications must be submitted no later than March 1 of the year the exemption begins. A buyer who closes and moves in after January 1 is encouraged to pre-file for the following year.</p>
-<p>That makes a closing in the next few weeks a real planning question. A home you buy after January 1 is not eligible for a 2027 homestead exemption, so the tax year you start in can change your first bill. Ask your lender and title company for a realistic closing timeline early, and do not rush an inspection or a flood and insurance review to hit a date.</p>
+<h2>New Florida requirements in 2026 and 2027</h2>
+<p>Florida law passed a phased flood insurance mandate for Citizens Property Insurance policyholders. Starting January 1, 2026, Citizens policyholders with dwelling coverage of $400,000 or more were required to carry separate flood insurance — even outside designated high-risk zones. That requirement is set to expand to all Citizens-insured homes by 2027.</p>
+<p>This matters for buyers in two ways. First, if the home you are buying is insured through Citizens and valued at or above that threshold, the seller's existing policy may already include flood coverage, but confirm it. Second, if the home sits outside a Special Flood Hazard Area (Zone A or V) but you plan to insure through Citizens, budget for the flood policy as well.</p>
+<p>The Volusia County 2026 Annual Report for public flood information notes that flooding is the most frequent and costly natural hazard in the county. DeBary and inland areas along the St. Johns River corridor illustrate how flood risk extends well beyond beachfront properties.</p>
 
-<h2>Tip 3: File for homestead yourself, and file on time</h2>
-<p>Buying a home does not automatically give you homestead. The Property Appraiser's page lists what each owner needs to bring:</p>
-<ul>
-<li>A Florida driver's license or Florida ID card.</li>
-<li>A Florida vehicle registration or Florida voter registration card, if registered.</li>
-<li>A Social Security number for each applicant and spouse, even if the spouse does not own or live in the home.</li>
-<li>Extra documents for trusts, non-citizens, or out-of-state property, as described on the county's page.</li>
-</ul>
-<p>The office is at 123 W. Indiana Ave., Room 102, DeLand, FL 32720, open Monday through Friday from 7:30 a.m. to 5:00 p.m., and the phone number is (386) 736-5901. The county also offers online filing. If you already have a Volusia homestead and are moving to a different Volusia home, the exemption does not transfer automatically. You must file a new application for the new address.</p>
+<h2>How flood insurance cost affects your monthly payment</h2>
+<p>Many buyers calculate a purchase price based on a mortgage payment and forget to add flood insurance to the monthly figure. For a Zone AE property, the difference can be $83–$292 per month. The LendingTree and NerdWallet NFIP data for Volusia County shows average annual NFIP costs of $511–$573 county-wide — that figure blends the whole county and largely reflects Zone X properties. It is not what you will pay on a Zone AE coastal property.</p>
+<p>Getting quotes from both NFIP (available through any licensed insurance agent) and private flood insurers is worth the time, especially in Volusia County, where private carriers have become increasingly competitive.</p>
 
-<h2>Tip 4: Expect a reassessment after you buy</h2>
-<p>Florida's Save Our Homes limit holds annual assessed-value increases on a homestead to 3% or the change in the Consumer Price Index, whichever is less. The Department of Revenue explains that when a property changes ownership, the property appraiser removes the seller's exemptions and reassesses the property so the assessed value equals just value (market value), effective January 1 after the purchase.</p>
-<p>In practical terms, do not use the seller's current tax bill to estimate your own. A seller with many years of capped assessments may pay far less than the next owner will. You can use the Property Appraiser's tax estimator to model your own situation, and ask your lender to build taxes and insurance into your monthly payment estimate.</p>
-<p>If you are moving from a Florida homestead, ask about Save Our Homes portability. The county says you must apply within three years and file the portability application with your homestead application. The amendment does not change portability.</p>
+<h2>How to check the flood zone before you offer</h2>
+<p>The official tool is the <a href="https://msc.fema.gov/portal/home">FEMA Flood Map Service Center</a>. Enter any Volusia County address to see the FIRM panel and zone designation. The Volusia County Property Appraiser website also includes flood zone data on individual parcel records.</p>
+<p>Important: 15% of MLS listings have been reported to show incorrect flood zones. Verify the zone yourself using FEMA's official map, not the listing sheet. If you are in Zone AE and the property sits higher than the Base Flood Elevation, an elevation certificate from a licensed surveyor can lower your NFIP premium significantly. Ask for the existing elevation certificate during due diligence — sellers of elevated properties frequently have one.</p>
 
-<h2>Tip 5: Remember what the exemption does not cover</h2>
-<p>Amendment 3 changes the tax side of ownership, not the other costs. Insurance, flood coverage, HOA or condo dues and maintenance are unaffected. Our guide to <a href="https://www.jorgelucenarealtor.com/blog/volusia-county-buyers-flood-zone-insurance-checks">flood zone and insurance checks for Volusia buyers</a> covers the other half of your monthly budget, and the <a href="https://www.jorgelucenarealtor.com/blog/volusia-housing-market-november-2026-update">November 2026 Volusia market update</a> shows where local prices and days on market stood last month.</p>
-<p>Rules and forms are still being finalized: the Department of Revenue says it will share more on rulemaking and form updates as they become available.</p>
+<h2>Down payment assistance and VA loans in flood zones</h2>
+<p>Programs like Florida Assist and Florida PLUS are available to qualifying first-time buyers regardless of flood zone. The City of Daytona Beach Down Payment Assistance Program reported helping 19 families become homeowners in 2025 through locally administered funds. VA loans, which carry no down payment requirement for eligible service members and veterans, do not exclude Zone AE properties, but lenders will require the flood policy as a loan condition. If you are using a VA loan and buying in a flood zone, the flood insurance premium becomes part of your housing expense when lenders calculate your debt-to-income ratio.</p>
 
-<p>This article is general information, not legal, tax or financial advice. Confirm details with the Property Appraiser and a licensed professional.</p>
+<h2>The right sequence for flood zone research</h2>
+<ol>
+<li>Search the address at the <a href="https://msc.fema.gov/portal/home">FEMA Flood Map Service Center</a> before touring.</li>
+<li>If the property is in Zone AE or VE, ask the seller for the elevation certificate during due diligence.</li>
+<li>Get flood insurance quotes — NFIP through any licensed agent and at least one private carrier — before writing an offer.</li>
+<li>Add the monthly flood cost to your housing payment calculation before setting your maximum price.</li>
+<li>If you are buying a Citizens-insured property at or above $400,000, confirm whether flood coverage is already included or is an additional cost.</li>
+</ol>
+<p>Flood zone questions come up early in every Volusia County transaction I work on. If you want a quick check on a specific address before you schedule a showing, reach out and I will pull the FEMA map and give you the zone information.</p>
 
-<h2>Next steps</h2>
-<p>If you are comparing homes, you can browse current properties in the <a href="https://www.jorgelucenarealtor.com/listing">home search</a>, and if you are selling in order to buy, <a href="https://www.jorgelucenarealtor.com/sell">find out what your home is worth</a>. You can also read our <a href="https://www.jorgelucenarealtor.com/neighborhood/156920116/ormondbeach">Ormond Beach community page</a> to compare areas.</p>
-<p>Sources: <a href="https://floridarevenue.com/property/Documents/PTO_BUL_26-21.pdf">Florida Department of Revenue, PTO 26-21</a>; <a href="https://vcpa.vcgov.org/exemption/homestead">Volusia County Property Appraiser, Homestead Exemption</a>; <a href="https://news.ballotpedia.org/2026/06/03/florida-voters-to-decide-expanded-homestead-tax-exemption-amendment-in-november/">Ballotpedia News</a>; <a href="https://www.fox13news.com/news/what-is-amendment-3-when-will-go-effect-how-does-impact-me">FOX 13 Tampa Bay</a>; <a href="https://www.floridarevenue.com/property/Documents/pt107.pdf">Florida Department of Revenue, property tax guide</a>.</p>
-<p><em>Graphics: original designs by Jorge Lucena Realtor; no third-party photos were used.</em></p>
-<p>Jorge Lucena, U.S. Marine | LPT Realty | 386-287-2045<br>jorgelucenarealtor.com | License SL3487908</p>]]></content:encoded><enclosure url="https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-02-amendment-3-homestead-featured.jpg" type="image/jpeg" length="122459"/><media:content url="https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-02-amendment-3-homestead-featured.jpg" medium="image" type="image/jpeg" width="1600" height="900"><media:title>Amendment 3 Homestead Exemption: Volusia Home Buyer Guide</media:title><media:description>Line illustration of a house with the title Amendment 3 and your Volusia home purchase</media:description></media:content></item>
-</channel></rss>
+<p><strong>Jorge Lucena, U.S. Marine</strong><br>LPT Realty | Daytona Beach Area<br>386-287-2045 | <a href="mailto:jorgelucenarealtor@gmail.com">jorgelucenarealtor@gmail.com</a></p>
+]]></content:encoded>
+  </item>
+  <item>
+    <title>Amendment 3 Homestead Exemption: Volusia Home Buyer Guide</title>
+    <link>https://www.jorgelucenarealtor.com/blog/amendment-3-homestead-exemption-volusia-home-buyer-guide</link>
+    <description>Florida&#x27;s Amendment 3 raises the homestead exemption in 2027. See what Volusia County buyers should know about dates, filing and reassessment.</description>
+    <pubDate>Wed, 02 Dec 2026 15:50:00 +0000</pubDate>
+    <guid isPermaLink="false">en-2026-12-02-amendment-3-homestead</guid>
+    <category>Daytona Beach Realtor</category>
+    <enclosure url="https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-02-amendment-3-homestead-featured.jpg" length="150000" type="image/jpeg"/>
+    <content:encoded><![CDATA[<p><img src="https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-02-amendment-3-homestead-featured.jpg" alt="Infographic: Amendment 3 homestead exemption changes in Florida for 2027, showing current $50K exemption rising to $75K" style="max-width:100%;height:auto;display:block;"></p>
+<p>Florida voters approved Amendment 3 in November 2024. Starting January 1, 2027, the standard homestead exemption rises from $50,000 to $75,000. If you plan to buy a home in Volusia County before that date, understanding the timeline—and what it means for your tax bill—can help you plan your offer and your budget.</p>
+<h2>What Amendment 3 actually changes</h2>
+<p>Florida&#x27;s homestead exemption reduces the assessed value of a primary residence for property-tax purposes. Under current law, the first $25,000 of assessed value is fully exempt; the next $25,000 (from $25,001 to $50,000) is taxable; and the second $25,000 exemption applies to assessed values above $75,000. Amendment 3 adds a new $25,000 exemption on the portion of assessed value between $100,001 and $125,000, bringing the total potential exemption to $75,000 for homes assessed above $125,000.</p>
+<p><img src="https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-02-amendment-3-homestead-chart.jpg" alt="Bar chart comparing annual property tax savings under current $50K exemption versus new $75K exemption for a Volusia County home assessed at $350,000" style="max-width:100%;height:auto;display:block;"></p>
+<h2>How it affects a Volusia County purchase</h2>
+<p>Volusia County&#x27;s combined millage rate (county, school, special districts) runs roughly 16–20 mills depending on the municipality. For a home assessed at $350,000, the extra $25,000 exemption from Amendment 3 saves approximately $400–$500 per year at a 16–20 mill rate. That&#x27;s $33–$42 per month—meaningful when calculating your true housing cost.</p>
+<p>Important: the exemption applies to <em>assessed value</em>, not purchase price. Florida&#x27;s Save Our Homes cap limits annual reassessment increases for homestead properties to 3% or the CPI rate, whichever is lower. New buyers are reassessed at market value the year after purchase, so your savings from Amendment 3 begin accruing from that reset assessed value.</p>
+<h2>Filing deadline and eligibility</h2>
+<p>To claim the homestead exemption for a given tax year, you must own and occupy the property as your primary residence on January 1 and file by March 1 of that year. For Amendment 3 to apply to your 2027 tax bill, you must be in the home and file by March 1, 2027.</p>
+<p>If you close on a Volusia County home before January 1, 2027, you can file for the full amended exemption by the March 1, 2027 deadline. If you close after January 1, 2027, your first full year of Amendment 3 savings will appear on your 2028 tax bill (filed by March 1, 2028).</p>
+<p>File online through the <a href="https://www.vcpa.net">Volusia County Property Appraiser</a> at vcpa.net. You will need your deed or closing disclosure and a Florida driver&#x27;s license or ID showing the property address.</p>
+<h2>Down payment assistance and VA loans</h2>
+<p>Many buyers using Florida&#x27;s down payment assistance programs—Florida Assist, Florida PLUS, Daytona Beach DPA—or VA loans qualify for homestead exemption on day one, provided they occupy the home as a primary residence. For VA borrowers, the homestead exemption is separate from the Florida property-tax discount for veterans with service-connected disabilities; you may qualify for both.</p>
+<h2>What to ask before you close</h2>
+<p>Ask for the seller&#x27;s most recent <em>Notice of Proposed Property Taxes</em> (TRIM notice) so you can see the current assessed value and any active exemptions. If the seller has homestead status, their Save Our Homes cap disappears on sale and the property is reassessed. Your lender will estimate taxes based on purchase price, but the first full-year bill may differ.</p>
+<p>If you have questions about Volusia County property taxes or timing your purchase to maximize the Amendment 3 benefit, reach out directly.</p>
+<p><strong>Jorge Lucena, U.S. Marine</strong><br>LPT Realty | Daytona Beach Area<br>386-287-2045 | jorgelucenarealtor@gmail.com</p>]]></content:encoded>
+  </item>
+  </channel>
+</rss>
