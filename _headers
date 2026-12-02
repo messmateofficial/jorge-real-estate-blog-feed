@@ -1,0 +1,11 @@
+/
+  X-Robots-Tag: noindex, nofollow
+/articles/*
+  X-Robots-Tag: noindex, nofollow
+/feeds/*
+  X-Robots-Tag: noindex
+  Cache-Control: public, max-age=300
+/data/*
+  X-Robots-Tag: noindex
+/tools/*
+  X-Robots-Tag: noindex
