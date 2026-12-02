@@ -1,23 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
-<channel><title>Jorge Lucena Realtor - Blog en español</title><link>https://www.jorgelucenarealtor.com/blog</link><description>Jorge Lucena Realtor - Blog en español</description><language>es</language><lastBuildDate>Wed, 02 Dec 2026 14:30:00 +0000</lastBuildDate><atom:link href="https://jorge-real-estate-blog-feed.pages.dev/feeds/es.xml" rel="self" type="application/rss+xml"/>
-<item><title>Port Orange: guía para conocer la ciudad</title><link>https://www.jorgelucenarealtor.com/blog/port-orange-guia-para-conocer-la-ciudad</link><guid isPermaLink="false">es-2026-12-01-port-orange</guid><pubDate>Tue, 01 Dec 2026 19:00:00 +0000</pubDate><dc:creator>Jorge Lucena</dc:creator><category>Port Orange Realtor</category><description>Conoce Port Orange, FL: población, parques como Riverwalk y Spruce Creek, y datos de vivienda del Censo para comparar con información clara.</description><content:encoded><![CDATA[<p><img src="https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-01-port-orange-featured.jpg" alt="Ilustración de un atardecer sobre el río con el título Port Orange: parques, río y vivienda" width="1600" height="900"></p>
-<p>Port Orange es una ciudad del condado de Volusia que limita con el río Halifax, en la costa este de Florida, al sur de Daytona Beach. Esta guía reúne datos verificados sobre su tamaño, sus parques y sus indicadores de vivienda para que puedas conocerla con información clara.</p>
+<channel><title>Jorge Lucena Realtor - Blog en español</title><link>https://www.jorgelucenarealtor.com/blog</link><description>Jorge Lucena Realtor - Blog en español</description><language>es</language><lastBuildDate>Wed, 02 Dec 2026 14:50:00 +0000</lastBuildDate><atom:link href="https://jorge-real-estate-blog-feed.pages.dev/feeds/es.xml" rel="self" type="application/rss+xml"/>
+<item><title>Port Orange: guía para conocer la ciudad</title><link>https://www.jorgelucenarealtor.com/blog/port-orange-guia-para-conocer-la-ciudad</link><guid isPermaLink="false">es-2026-12-01-port-orange</guid><pubDate>Tue, 01 Dec 2026 19:00:00 +0000</pubDate><dc:creator>Jorge Lucena</dc:creator><category>Port Orange Realtor</category><description>Conoce Port Orange, FL: población, parques como Riverwalk y Spruce Creek, y datos de vivienda del Censo para comparar con información clara.</description><content:encoded><![CDATA[<p>Port Orange es una ciudad del condado de Volusia que limita con el río Halifax, en la costa este de Florida, al sur de Daytona Beach. Esta guía reúne datos verificados sobre su tamaño, sus parques y sus indicadores de vivienda para que puedas conocerla con información clara.</p>
 <h2>Port Orange en cifras</h2>
 <p>Según la Oficina del Censo de EE. UU., Port Orange tenía 62,596 habitantes en el censo de abril de 2020, y la estimación del 1 de julio de 2023 es de 65,966. Estos son los indicadores de vivienda e ingresos del período 2019–2023 (Encuesta sobre la Comunidad Estadounidense):</p>
-<p><img src="https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-01-port-orange-stats.jpg" alt="Tabla gráfica con datos del Censo de Port Orange: población, vivienda propia, valor mediano, alquiler e ingreso" width="1600" height="900"></p>
-<table>
-<thead><tr><th>Indicador</th><th>Port Orange</th></tr></thead>
+<p><img src="https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-01-port-orange-stats.jpg" alt="Tabla gráfica con datos del Censo de Port Orange: población, vivienda propia, valor mediano, alquiler e ingreso" style="max-width:100%;height:auto;display:block;"></p>
+<table style="border-collapse:collapse;width:100%;max-width:640px;margin:16px 0;">
+<thead><tr><th style="border:1px solid #d9d2c5;padding:8px 12px;text-align:left;">Indicador</th><th style="border:1px solid #d9d2c5;padding:8px 12px;text-align:left;">Port Orange</th></tr></thead>
 <tbody>
-<tr><td>Viviendas ocupadas por sus propietarios</td><td>73.2 %</td></tr>
-<tr><td>Valor mediano de la vivienda ocupada por su propietario</td><td>$287,900</td></tr>
-<tr><td>Alquiler bruto mediano</td><td>$1,448 al mes</td></tr>
-<tr><td>Ingreso mediano por hogar</td><td>$68,955</td></tr>
+<tr><td style="border:1px solid #d9d2c5;padding:8px 12px;text-align:left;">Viviendas ocupadas por sus propietarios</td><td style="border:1px solid #d9d2c5;padding:8px 12px;text-align:left;">73.2 %</td></tr>
+<tr><td style="border:1px solid #d9d2c5;padding:8px 12px;text-align:left;">Valor mediano de la vivienda ocupada por su propietario</td><td style="border:1px solid #d9d2c5;padding:8px 12px;text-align:left;">$287,900</td></tr>
+<tr><td style="border:1px solid #d9d2c5;padding:8px 12px;text-align:left;">Alquiler bruto mediano</td><td style="border:1px solid #d9d2c5;padding:8px 12px;text-align:left;">$1,448 al mes</td></tr>
+<tr><td style="border:1px solid #d9d2c5;padding:8px 12px;text-align:left;">Ingreso mediano por hogar</td><td style="border:1px solid #d9d2c5;padding:8px 12px;text-align:left;">$68,955</td></tr>
 </tbody>
 </table>
 <p><em>Fuente: U.S. Census Bureau, QuickFacts (censo 2020, estimación 2023 y encuesta 2019–2023). Son valores medianos de toda la ciudad y no equivalen al precio de venta actual de una propiedad.</em></p>
 <h2>Parques y naturaleza</h2>
-<p><img src="https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-01-port-orange-parks.jpg" alt="Tres tarjetas con Riverwalk Park, Dunlawton Sugar Mill Gardens y Spruce Creek Preserve" width="1600" height="900"></p>
+<p><img src="https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-01-port-orange-parks.jpg" alt="Tres tarjetas con Riverwalk Park, Dunlawton Sugar Mill Gardens y Spruce Creek Preserve" style="max-width:100%;height:auto;display:block;"></p>
 <h3>Riverwalk Park</h3>
 <p>Ubicado en 3459 S. Ridgewood Ave., este parque de unos 10 acres está entre el río Halifax y Ridgewood Avenue. Cuenta con áreas verdes abiertas, caminos junto al agua, un área de juegos de agua (splash pad) y acceso para tablas de remo. Se inauguró en noviembre de 2017, cuando la ciudad celebró sus 150 años, ya que Port Orange se fundó en 1867.</p>
 <h3>Dunlawton Sugar Mill Gardens</h3>
