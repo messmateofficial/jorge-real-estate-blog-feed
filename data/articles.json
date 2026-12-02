@@ -146,5 +146,38 @@
    "https://www.va.gov/housing-assistance/home-loans/funding-fee-and-closing-costs/",
    "https://www.va.gov/housing-assistance/home-loans/loan-limits/"
   ]
+ },
+ {
+  "id": "es-2026-12-03-ayuda-pago-inicial-florida",
+  "language": "es",
+  "title": "Ayuda para el pago inicial en Florida: guía 2026",
+  "slug": "ayuda-pago-inicial-florida-programas-florida-housing",
+  "meta_title": "Ayuda para el pago inicial en Florida: guía 2026",
+  "meta_description": "Florida Assist, FL HLP y Hometown Heroes: cuánto ofrecen, qué piden y qué preguntarle a tu prestamista antes de comprar tu primera casa.",
+  "category": "Daytona Beach Realtor",
+  "prepared": "2026-12-02",
+  "rss_submitted": "2026-12-02",
+  "import_status": "pending",
+  "published": null,
+  "live_url": null,
+  "verification": "pending; re-check fund availability on floridahousing.org before publishing",
+  "canonical": "https://www.jorgelucenarealtor.com/blog/ayuda-pago-inicial-florida-programas-florida-housing",
+  "images": {
+   "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-03-ayuda-pago-inicial-florida-featured.jpg",
+   "programas": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-03-ayuda-pago-inicial-florida-programas.jpg"
+  },
+  "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos.",
+  "objectives": [
+   "organic Google traffic",
+   "qualified buyer leads",
+   "AI-search visibility",
+   "property-search traffic"
+  ],
+  "category_type": "down payment assistance",
+  "sources": [
+   "https://floridahousing.org/programs/homebuyer-overview-page",
+   "https://www.floridahousing.org/hometown-heroes",
+   "https://www.floridahousing.org/press/press-releases/releases"
+  ]
  }
 ]
