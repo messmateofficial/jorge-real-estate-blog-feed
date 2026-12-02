@@ -111,5 +111,40 @@
    "zones": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-02-flood-zones-volusia-zones.jpg"
   },
   "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos."
+ },
+ {
+  "id": "en-2026-12-03-va-loan-volusia",
+  "language": "en",
+  "title": "VA Loan in Volusia County: Eligibility and Funding Fee",
+  "slug": "va-loan-volusia-county-eligibility-funding-fee",
+  "meta_title": "VA Loan in Volusia County: Eligibility and Funding Fee",
+  "meta_description": "How VA loans work for Volusia County buyers: eligibility, the Certificate of Eligibility, funding fee rates and the steps to closing.",
+  "category": "Daytona Beach Realtor",
+  "prepared": "2026-12-02",
+  "rss_submitted": "2026-12-02",
+  "import_status": "pending",
+  "published": null,
+  "live_url": null,
+  "verification": "pending",
+  "canonical": "https://www.jorgelucenarealtor.com/blog/va-loan-volusia-county-eligibility-funding-fee",
+  "images": {
+   "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-03-va-loan-volusia-featured.jpg",
+   "chart": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-03-va-loan-volusia-chart.jpg"
+  },
+  "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos.",
+  "objectives": [
+   "AI-search visibility",
+   "military and veteran relocation inquiries",
+   "qualified buyer leads",
+   "property-search traffic"
+  ],
+  "category_type": "VA loan education",
+  "sources": [
+   "https://www.va.gov/housing-assistance/home-loans/",
+   "https://www.va.gov/housing-assistance/home-loans/eligibility/",
+   "https://www.va.gov/housing-assistance/home-loans/how-to-request-coe/",
+   "https://www.va.gov/housing-assistance/home-loans/funding-fee-and-closing-costs/",
+   "https://www.va.gov/housing-assistance/home-loans/loan-limits/"
+  ]
  }
 ]
