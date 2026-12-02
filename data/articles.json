@@ -15,9 +15,9 @@
   "verification": "pending",
   "canonical": "https://www.jorgelucenarealtor.com/blog/port-orange-guia-para-conocer-la-ciudad",
   "images": {
-   "featured": "https://messmateofficial.github.io/jorge-real-estate-blog-feed/assets/images/2026/12/es-2026-12-01-port-orange-featured.jpg",
-   "stats": "https://messmateofficial.github.io/jorge-real-estate-blog-feed/assets/images/2026/12/es-2026-12-01-port-orange-stats.jpg",
-   "parks": "https://messmateofficial.github.io/jorge-real-estate-blog-feed/assets/images/2026/12/es-2026-12-01-port-orange-parks.jpg"
+   "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-01-port-orange-featured.jpg",
+   "stats": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-01-port-orange-stats.jpg",
+   "parks": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-01-port-orange-parks.jpg"
   },
   "revised": "2026-12-02",
   "image_credits": "Ilustración de portada y gráficos originales de Jorge Lucena Realtor; sin fotografías de terceros.",
@@ -25,7 +25,7 @@
    "date": "2026-12-02",
    "parks": "verified against Volusia County and Observer Local News",
    "links": "all three internal links load",
-   "census": "not re-verified: QuickFacts in maintenance on 2026-12-02"
+   "census": "verified 2026-12-02 against data.census.gov (ACS 2019-2023 DP03/DP04, 2020 Census P1) and Census Vintage 2023 city estimates"
   }
  }
 ]
