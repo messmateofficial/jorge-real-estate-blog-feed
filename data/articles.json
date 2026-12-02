@@ -9,7 +9,7 @@
   "category": "Port Orange Realtor",
   "prepared": "2026-12-01",
   "rss_submitted": "2026-12-01",
-  "import_status": "not_tested",
+  "import_status": "draft_imported_2026-12-02_then_test_draft_trashed; Lofty did not re-import the same guid",
   "published": null,
   "live_url": null,
   "verification": "pending",
@@ -27,5 +27,47 @@
    "links": "all three internal links load",
    "census": "verified 2026-12-02 against data.census.gov (ACS 2019-2023 DP03/DP04, 2020 Census P1) and Census Vintage 2023 city estimates"
   }
+ },
+ {
+  "id": "en-2026-12-02-amendment-3-homestead",
+  "language": "en",
+  "title": "Amendment 3 Homestead Exemption: Volusia Home Buyer Guide",
+  "slug": "amendment-3-homestead-exemption-volusia-home-buyer-guide",
+  "meta_title": "Amendment 3 Homestead Changes for Volusia Home Buyers",
+  "meta_description": "Florida's Amendment 3 raises the homestead exemption in 2027. See what Volusia County buyers should know about dates, filing and reassessment.",
+  "category": "Daytona Beach Realtor",
+  "prepared": "2026-12-02",
+  "rss_submitted": "2026-12-02",
+  "import_status": "draft_test_pending",
+  "published": null,
+  "live_url": null,
+  "verification": "pending",
+  "canonical": "https://www.jorgelucenarealtor.com/blog/amendment-3-homestead-exemption-volusia-home-buyer-guide",
+  "images": {
+   "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-02-amendment-3-homestead-featured.jpg",
+   "chart": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-02-amendment-3-homestead-chart.jpg"
+  },
+  "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos."
+ },
+ {
+  "id": "es-2026-11-27-limite-prestamos-2027",
+  "language": "es",
+  "title": "Límite de préstamos 2027: qué cambia en Volusia",
+  "slug": "limite-de-prestamos-2027-que-cambia-en-volusia",
+  "meta_title": "Límite de préstamos 2027: qué cambia en Volusia",
+  "meta_description": "La FHFA fijó en $855,400 el límite base conforme para 2027. Qué significa si compras casa en Volusia y cómo prepararte.",
+  "category": "Daytona Beach Realtor",
+  "prepared": "2026-11-27",
+  "rss_submitted": "2026-12-02",
+  "import_status": "draft_test_pending",
+  "published": null,
+  "live_url": null,
+  "verification": "pending",
+  "canonical": "https://www.jorgelucenarealtor.com/blog/limite-de-prestamos-2027-que-cambia-en-volusia",
+  "images": {
+   "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/11/es-2026-11-27-limite-prestamos-2027-featured.jpg",
+   "chart": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/11/es-2026-11-27-limite-prestamos-2027-chart.jpg"
+  },
+  "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos."
  }
 ]
