@@ -215,5 +215,42 @@
    "https://myfloridacfo.com/division/consumers/understanding-insurance/title-insurance-overview",
    "https://www.consumerfinance.gov/owning-a-home/closing-disclosure/"
   ]
+ },
+ {
+  "id": "es-2026-12-04-impuestos-propiedad-volusia",
+  "language": "es",
+  "title": "Impuestos de propiedad en Volusia: fechas y descuentos",
+  "slug": "impuestos-propiedad-volusia-descuento-homestead",
+  "meta_title": "Impuestos de propiedad en Volusia: fechas y descuentos",
+  "meta_description": "Cuándo llega la factura en Volusia, qué descuento hay en diciembre, qué cambia si compras y cómo afecta la Enmienda 3 a tus impuestos.",
+  "category": "Daytona Beach Realtor",
+  "prepared": "2026-12-03",
+  "rss_submitted": "2026-12-03",
+  "import_status": "pending",
+  "published": null,
+  "live_url": null,
+  "verification": "pending; re-check Tax Collector discount schedule and Amendment 3 implementation details before publishing",
+  "canonical": "https://www.jorgelucenarealtor.com/blog/impuestos-propiedad-volusia-descuento-homestead",
+  "images": {
+   "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-04-impuestos-propiedad-volusia-featured.jpg",
+   "chart": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-04-impuestos-propiedad-volusia-descuentos.jpg"
+  },
+  "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos.",
+  "objectives": [
+   "organic Google traffic",
+   "qualified buyer leads",
+   "AI-search visibility",
+   "home-valuation requests",
+   "property-search traffic"
+  ],
+  "category_type": "property taxes",
+  "sources": [
+   "https://volusiatax.gov/taxes/due-dates-discounts-payment-options.html",
+   "https://www.flsenate.gov/Laws/Statutes/2025/197.162",
+   "https://vcpa.vcgov.org/faq.html",
+   "https://vcpa.vcgov.org/homestead.html",
+   "https://paproapp.vcgov.org/info/amendment3",
+   "https://baynews9.com/fl/tampa/news/2026/11/04/florida-voters-approve-amendment--providing-property-tax-relief-for-homeowners"
+  ]
  }
 ]
