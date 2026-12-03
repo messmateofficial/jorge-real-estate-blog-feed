@@ -179,5 +179,41 @@
    "https://www.floridahousing.org/hometown-heroes",
    "https://www.floridahousing.org/press/press-releases/releases"
   ]
+ },
+ {
+  "id": "en-2026-12-04-closing-costs-volusia",
+  "language": "en",
+  "title": "Closing Costs in Volusia County: A Buyer's Guide",
+  "slug": "closing-costs-volusia-county-buyer-guide",
+  "meta_title": "Closing Costs in Volusia County: A Buyer's Guide",
+  "meta_description": "What Volusia County buyers pay at closing: Florida's doc stamps, intangible tax and title premium, with a worked $350,000 example.",
+  "category": "Daytona Beach Realtor",
+  "prepared": "2026-12-03",
+  "rss_submitted": "2026-12-03",
+  "import_status": "pending",
+  "published": null,
+  "live_url": null,
+  "verification": "pending",
+  "canonical": "https://www.jorgelucenarealtor.com/blog/closing-costs-volusia-county-buyer-guide",
+  "images": {
+   "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-04-closing-costs-volusia-featured.jpg",
+   "chart": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-04-closing-costs-volusia-chart.jpg"
+  },
+  "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos.",
+  "objectives": [
+   "organic Google traffic",
+   "qualified buyer leads",
+   "AI-search visibility",
+   "home-valuation requests"
+  ],
+  "category_type": "mortgage and financing education",
+  "sources": [
+   "https://www.flsenate.gov/Laws/Statutes/2025/201.08",
+   "https://www.flsenate.gov/Laws/Statutes/2025/201.02",
+   "https://www.flsenate.gov/Laws/Statutes/2025/199.133",
+   "https://floridarevenue.com/taxes/taxesfees/pages/doc_stamp.aspx",
+   "https://myfloridacfo.com/division/consumers/understanding-insurance/title-insurance-overview",
+   "https://www.consumerfinance.gov/owning-a-home/closing-disclosure/"
+  ]
  }
 ]
