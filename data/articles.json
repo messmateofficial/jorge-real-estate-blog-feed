@@ -288,5 +288,43 @@
    "https://www.nar.realtor/the-facts/home-sellers-what-the-nar-settlement-means",
    "https://barneswalker.com/who-pays-what-in-a-florida-closing/"
   ]
+ },
+ {
+  "id": "es-2026-12-05-inspeccion-mitigacion-vientos",
+  "language": "es",
+  "title": "Inspección de mitigación de vientos en Florida",
+  "slug": "inspeccion-mitigacion-vientos-seguro-florida",
+  "meta_title": "Inspección de mitigación de vientos en Florida",
+  "meta_description": "Qué revisa la inspección de mitigación de vientos, quién puede firmarla, cuánto dura y cómo usarla al pedir cotizaciones de seguro para tu casa.",
+  "category": "Daytona Beach Realtor",
+  "prepared": "2026-12-04",
+  "rss_submitted": "2026-12-04",
+  "import_status": "pending",
+  "published": null,
+  "live_url": null,
+  "verification": "pending; re-check OIR wind mitigation page, form OIR-B1-1802 Rev. 04/26 status and My Safe Florida Home availability before publishing",
+  "canonical": "https://www.jorgelucenarealtor.com/blog/inspeccion-mitigacion-vientos-seguro-florida",
+  "images": {
+   "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-05-inspeccion-mitigacion-vientos-featured.jpg",
+   "chart": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-05-inspeccion-mitigacion-vientos-formulario.jpg"
+  },
+  "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos.",
+  "objectives": [
+   "organic Google traffic",
+   "qualified buyer leads",
+   "AI-search visibility",
+   "property-search traffic",
+   "home-valuation requests"
+  ],
+  "category_type": "insurance",
+  "sources": [
+   "https://floir.gov/consumers/wind-mitigation-resources",
+   "https://floir.gov/property-casualty/premium-discounts-for-hurricane-loss-mitigation",
+   "https://www.flsenate.gov/Laws/Statutes/2025/627.0629",
+   "https://www.flsenate.gov/Laws/Statutes/2024/627.711",
+   "https://www.citizensfla.com/plb/-/asset_publisher/3YC3hsskaUbZ/content/id/40324892/pop_up",
+   "https://www.insurancejournal.com/app/uploads/2026/03/B1-1802-new-version.pdf",
+   "https://mysafeflhome.com"
+  ]
  }
 ]
