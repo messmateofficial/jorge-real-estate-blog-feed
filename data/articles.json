@@ -402,5 +402,39 @@
    "https://sfyl.ifas.ufl.edu/volusia/housing-and-finance",
    "https://www.floridahousing.org/programs/homebuyer-overview-page"
   ]
+ },
+ {
+  "id": "es-2026-12-08-mudarse-a-volusia",
+  "language": "es",
+  "title": "Mudarse a Volusia: lista de pasos y fechas clave",
+  "slug": "mudarse-a-volusia-lista-pasos-fechas",
+  "meta_title": "Mudarse a Volusia: lista de pasos y fechas clave",
+  "meta_description": "Seguro, licencia de Florida y homestead: las fechas que debes tener presentes al mudarte a Volusia, con enlaces a las fuentes oficiales.",
+  "category": "Daytona Beach Realtor",
+  "prepared": "2026-12-07",
+  "rss_submitted": "2026-12-07",
+  "import_status": "pending",
+  "published": null,
+  "live_url": null,
+  "verification": "pending",
+  "canonical": "https://www.jorgelucenarealtor.com/blog/mudarse-a-volusia-lista-pasos-fechas",
+  "images": {
+   "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-08-mudarse-a-volusia-featured.jpg",
+   "ruta": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-08-mudarse-a-volusia-ruta.jpg"
+  },
+  "image_credits": "Gráficos originales de Jorge Lucena Realtor; sin fotos de terceros.",
+  "objectives": [
+   "organic Google traffic",
+   "qualified buyer leads",
+   "military and veteran relocation inquiries",
+   "AI-search visibility",
+   "property-search traffic"
+  ],
+  "category_type": "relocation guides",
+  "sources": [
+   "https://flhsmv.gov/new-resident",
+   "https://vcpa.vcgov.org/homestead.html",
+   "https://floridarevenue.com/faq/Pages/FAQDetails.aspx?FAQID=1466"
+  ]
  }
 ]
