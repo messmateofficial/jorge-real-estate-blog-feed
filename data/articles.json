@@ -436,5 +436,44 @@
    "https://vcpa.vcgov.org/homestead.html",
    "https://floridarevenue.com/faq/Pages/FAQDetails.aspx?FAQID=1466"
   ]
+ },
+ {
+  "id": "en-2026-12-09-living-new-smyrna-beach",
+  "language": "en",
+  "title": "Living in New Smyrna Beach, FL: A Home Buyer's Guide",
+  "slug": "living-in-new-smyrna-beach-fl-home-buyers-guide",
+  "meta_title": "Living in New Smyrna Beach, FL: A Home Buyer's Guide",
+  "meta_description": "New Smyrna Beach at a glance: Census housing numbers, beach parking, Smyrna Dunes hours and the flood-zone check to run before you buy.",
+  "category": "Daytona Beach Realtor",
+  "prepared": "2026-12-08",
+  "rss_submitted": "2026-12-08",
+  "import_status": "pending",
+  "published": null,
+  "live_url": null,
+  "verification": "pending",
+  "canonical": "https://www.jorgelucenarealtor.com/blog/living-in-new-smyrna-beach-fl-home-buyers-guide",
+  "images": {
+   "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-09-living-new-smyrna-beach-featured.jpg",
+   "hours": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-09-living-new-smyrna-beach-hours.jpg"
+  },
+  "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos.",
+  "objectives": [
+   "organic Google traffic",
+   "qualified buyer leads",
+   "qualified seller leads",
+   "AI-search visibility",
+   "property-search traffic",
+   "home-valuation requests"
+  ],
+  "category_type": "neighborhood and community guides",
+  "sources": [
+   "https://www.census.gov/quickfacts/fact/table/newsmyrnabeachcityflorida/PST045224",
+   "https://www.volusia.org/services/public-works/coastal-division/coastal-parks/smyrna-dunes-park",
+   "https://parkvolusia.org/beach-parking",
+   "https://www.nps.gov/cana/index.htm",
+   "https://www.nps.gov/cana/planyourvisit/fees.htm",
+   "https://www.cityofnsb.com/1325/Flood-Protection",
+   "https://nsb.visitnsbfl.com/nsb-area/new-smyrna-beach"
+  ]
  }
 ]
