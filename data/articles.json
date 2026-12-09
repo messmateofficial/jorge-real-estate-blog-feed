@@ -1,556 +1,596 @@
 [
- {
-  "id": "es-2026-12-01-port-orange",
-  "language": "es",
-  "title": "Port Orange: guía para conocer la ciudad",
-  "slug": "port-orange-guia-para-conocer-la-ciudad",
-  "meta_title": "Port Orange, FL: guía de la ciudad, parques y vivienda",
-  "meta_description": "Conoce Port Orange, FL: población, parques como Riverwalk y Spruce Creek, y datos de vivienda del Censo para comparar con información clara.",
-  "category": "Port Orange Realtor",
-  "prepared": "2026-12-01",
-  "rss_submitted": "2026-12-01",
-  "import_status": "imported as draft 2026-12-02; restored from Trash and layout corrected in the Lofty editor",
-  "published": null,
-  "live_url": null,
-  "verification": "pending",
-  "canonical": "https://www.jorgelucenarealtor.com/blog/port-orange-guia-para-conocer-la-ciudad",
-  "images": {
-   "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-01-port-orange-featured.jpg",
-   "stats": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-01-port-orange-stats.jpg",
-   "parks": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-01-port-orange-parks.jpg"
+  {
+    "id": "es-2026-12-01-port-orange",
+    "language": "es",
+    "title": "Port Orange: guía para conocer la ciudad",
+    "slug": "port-orange-guia-para-conocer-la-ciudad",
+    "meta_title": "Port Orange, FL: guía de la ciudad, parques y vivienda",
+    "meta_description": "Conoce Port Orange, FL: población, parques como Riverwalk y Spruce Creek, y datos de vivienda del Censo para comparar con información clara.",
+    "category": "Port Orange Realtor",
+    "prepared": "2026-12-01",
+    "rss_submitted": "2026-12-01",
+    "import_status": "imported as draft 2026-12-02; restored from Trash and layout corrected in the Lofty editor",
+    "published": null,
+    "live_url": null,
+    "verification": "pending",
+    "canonical": "https://www.jorgelucenarealtor.com/blog/port-orange-guia-para-conocer-la-ciudad",
+    "images": {
+      "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-01-port-orange-featured.jpg",
+      "stats": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-01-port-orange-stats.jpg",
+      "parks": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-01-port-orange-parks.jpg"
+    },
+    "revised": "2026-12-02",
+    "image_credits": "Ilustración de portada y gráficos originales de Jorge Lucena Realtor; sin fotografías de terceros.",
+    "fact_check": {
+      "date": "2026-12-02",
+      "parks": "verified against Volusia County and Observer Local News",
+      "links": "all three internal links load",
+      "census": "verified 2026-12-02 against data.census.gov (ACS 2019-2023 DP03/DP04, 2020 Census P1) and Census Vintage 2023 city estimates"
+    }
   },
-  "revised": "2026-12-02",
-  "image_credits": "Ilustración de portada y gráficos originales de Jorge Lucena Realtor; sin fotografías de terceros.",
-  "fact_check": {
-   "date": "2026-12-02",
-   "parks": "verified against Volusia County and Observer Local News",
-   "links": "all three internal links load",
-   "census": "verified 2026-12-02 against data.census.gov (ACS 2019-2023 DP03/DP04, 2020 Census P1) and Census Vintage 2023 city estimates"
+  {
+    "id": "en-2026-12-02-amendment-3-homestead",
+    "language": "en",
+    "title": "Amendment 3 Homestead Exemption: Volusia Home Buyer Guide",
+    "slug": "amendment-3-homestead-exemption-volusia-home-buyer-guide",
+    "meta_title": "Amendment 3 Homestead Changes for Volusia Home Buyers",
+    "meta_description": "Florida's Amendment 3 raises the homestead exemption in 2027. See what Volusia County buyers should know about dates, filing and reassessment.",
+    "category": "Daytona Beach Realtor",
+    "prepared": "2026-12-02",
+    "rss_submitted": "2026-12-02",
+    "import_status": "imported as draft 2026-12-02; cover added in the Lofty editor; featured thumbnail still shows the chart",
+    "published": null,
+    "live_url": null,
+    "verification": "pending",
+    "canonical": "https://www.jorgelucenarealtor.com/blog/amendment-3-homestead-exemption-volusia-home-buyer-guide",
+    "images": {
+      "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-02-amendment-3-homestead-featured.jpg",
+      "chart": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-02-amendment-3-homestead-chart.jpg"
+    },
+    "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos."
+  },
+  {
+    "id": "es-2026-11-27-limite-prestamos-2027",
+    "language": "es",
+    "title": "Límite de préstamos 2027: qué cambia en Volusia",
+    "slug": "limite-de-prestamos-2027-que-cambia-en-volusia",
+    "meta_title": "Límite de préstamos 2027: qué cambia en Volusia",
+    "meta_description": "La FHFA fijó en $855,400 el límite base conforme para 2027. Qué significa si compras casa en Volusia y cómo prepararte.",
+    "category": "Daytona Beach Realtor",
+    "prepared": "2026-11-27",
+    "rss_submitted": "2026-12-02",
+    "import_status": "imported as draft 2026-12-02; cover added in the Lofty editor; featured thumbnail still shows the chart",
+    "published": null,
+    "live_url": null,
+    "verification": "pending",
+    "canonical": "https://www.jorgelucenarealtor.com/blog/limite-de-prestamos-2027-que-cambia-en-volusia",
+    "images": {
+      "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/11/es-2026-11-27-limite-prestamos-2027-featured.jpg",
+      "chart": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/11/es-2026-11-27-limite-prestamos-2027-chart.jpg"
+    },
+    "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos."
+  },
+  {
+    "id": "es-2026-11-30-tasas-hipotecarias",
+    "language": "es",
+    "title": "Tasas hipotecarias hoy: qué significan para comprar en Volusia",
+    "slug": "tasas-hipotecarias-hoy-que-significan-para-comprar-en-volusia",
+    "meta_title": "Tasas hipotecarias y compra de casa en Volusia, FL",
+    "meta_description": "Qué pasó con las tasas a fines de noviembre de 2026 y cómo preparar tu compra en Volusia: pagos, cotizaciones y primeros pasos.",
+    "category": "Daytona Beach Realtor",
+    "prepared": "2026-11-30",
+    "rss_submitted": "2026-12-02",
+    "import_status": "imported as draft 2026-12-02 with the final format; no manual fix needed",
+    "published": null,
+    "live_url": null,
+    "verification": "pending; re-check Freddie Mac PMMS (Dec 3 release) before publishing",
+    "canonical": "https://www.jorgelucenarealtor.com/blog/tasas-hipotecarias-hoy-que-significan-para-comprar-en-volusia",
+    "images": {
+      "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/11/es-2026-11-30-tasas-hipotecarias-featured.jpg",
+      "chart": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/11/es-2026-11-30-tasas-hipotecarias-chart.jpg"
+    },
+    "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos."
+  },
+  {
+    "id": "en-2026-12-02-flood-zones-volusia",
+    "language": "en",
+    "title": "Flood Zones and Home Insurance in Volusia County: What Every Buyer Must Know",
+    "slug": "flood-zones-home-insurance-volusia-county-buyer-guide",
+    "meta_title": "Flood Zones and Home Insurance in Volusia County: What Every Buyer Must Know",
+    "meta_description": "FEMA flood zones, the new Florida Citizens Insurance mandate, and what every Volusia County buyer should check before making an offer.",
+    "category": "Daytona Beach Realtor",
+    "prepared": "2026-12-02",
+    "rss_submitted": "2026-12-02",
+    "import_status": "pending",
+    "published": null,
+    "live_url": null,
+    "verification": "pending",
+    "canonical": "https://www.jorgelucenarealtor.com/blog/flood-zones-home-insurance-volusia-county-buyer-guide",
+    "images": {
+      "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-02-flood-zones-volusia-featured.jpg",
+      "zones": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-02-flood-zones-volusia-zones.jpg"
+    },
+    "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos."
+  },
+  {
+    "id": "en-2026-12-03-va-loan-volusia",
+    "language": "en",
+    "title": "VA Loan in Volusia County: Eligibility and Funding Fee",
+    "slug": "va-loan-volusia-county-eligibility-funding-fee",
+    "meta_title": "VA Loan in Volusia County: Eligibility and Funding Fee",
+    "meta_description": "How VA loans work for Volusia County buyers: eligibility, the Certificate of Eligibility, funding fee rates and the steps to closing.",
+    "category": "Daytona Beach Realtor",
+    "prepared": "2026-12-02",
+    "rss_submitted": "2026-12-02",
+    "import_status": "pending",
+    "published": null,
+    "live_url": null,
+    "verification": "pending",
+    "canonical": "https://www.jorgelucenarealtor.com/blog/va-loan-volusia-county-eligibility-funding-fee",
+    "images": {
+      "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-03-va-loan-volusia-featured.jpg",
+      "chart": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-03-va-loan-volusia-chart.jpg"
+    },
+    "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos.",
+    "objectives": [
+      "AI-search visibility",
+      "military and veteran relocation inquiries",
+      "qualified buyer leads",
+      "property-search traffic"
+    ],
+    "category_type": "VA loan education",
+    "sources": [
+      "https://www.va.gov/housing-assistance/home-loans/",
+      "https://www.va.gov/housing-assistance/home-loans/eligibility/",
+      "https://www.va.gov/housing-assistance/home-loans/how-to-request-coe/",
+      "https://www.va.gov/housing-assistance/home-loans/funding-fee-and-closing-costs/",
+      "https://www.va.gov/housing-assistance/home-loans/loan-limits/"
+    ]
+  },
+  {
+    "id": "es-2026-12-03-ayuda-pago-inicial-florida",
+    "language": "es",
+    "title": "Ayuda para el pago inicial en Florida: guía 2026",
+    "slug": "ayuda-pago-inicial-florida-programas-florida-housing",
+    "meta_title": "Ayuda para el pago inicial en Florida: guía 2026",
+    "meta_description": "Florida Assist, FL HLP y Hometown Heroes: cuánto ofrecen, qué piden y qué preguntarle a tu prestamista antes de comprar tu primera casa.",
+    "category": "Daytona Beach Realtor",
+    "prepared": "2026-12-02",
+    "rss_submitted": "2026-12-02",
+    "import_status": "pending",
+    "published": null,
+    "live_url": null,
+    "verification": "pending; re-check fund availability on floridahousing.org before publishing",
+    "canonical": "https://www.jorgelucenarealtor.com/blog/ayuda-pago-inicial-florida-programas-florida-housing",
+    "images": {
+      "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-03-ayuda-pago-inicial-florida-featured.jpg",
+      "programas": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-03-ayuda-pago-inicial-florida-programas.jpg"
+    },
+    "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos.",
+    "objectives": [
+      "organic Google traffic",
+      "qualified buyer leads",
+      "AI-search visibility",
+      "property-search traffic"
+    ],
+    "category_type": "down payment assistance",
+    "sources": [
+      "https://floridahousing.org/programs/homebuyer-overview-page",
+      "https://www.floridahousing.org/hometown-heroes",
+      "https://www.floridahousing.org/press/press-releases/releases"
+    ]
+  },
+  {
+    "id": "en-2026-12-04-closing-costs-volusia",
+    "language": "en",
+    "title": "Closing Costs in Volusia County: A Buyer's Guide",
+    "slug": "closing-costs-volusia-county-buyer-guide",
+    "meta_title": "Closing Costs in Volusia County: A Buyer's Guide",
+    "meta_description": "What Volusia County buyers pay at closing: Florida's doc stamps, intangible tax and title premium, with a worked $350,000 example.",
+    "category": "Daytona Beach Realtor",
+    "prepared": "2026-12-03",
+    "rss_submitted": "2026-12-03",
+    "import_status": "pending",
+    "published": null,
+    "live_url": null,
+    "verification": "pending",
+    "canonical": "https://www.jorgelucenarealtor.com/blog/closing-costs-volusia-county-buyer-guide",
+    "images": {
+      "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-04-closing-costs-volusia-featured.jpg",
+      "chart": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-04-closing-costs-volusia-chart.jpg"
+    },
+    "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos.",
+    "objectives": [
+      "organic Google traffic",
+      "qualified buyer leads",
+      "AI-search visibility",
+      "home-valuation requests"
+    ],
+    "category_type": "mortgage and financing education",
+    "sources": [
+      "https://www.flsenate.gov/Laws/Statutes/2025/201.08",
+      "https://www.flsenate.gov/Laws/Statutes/2025/201.02",
+      "https://www.flsenate.gov/Laws/Statutes/2025/199.133",
+      "https://floridarevenue.com/taxes/taxesfees/pages/doc_stamp.aspx",
+      "https://myfloridacfo.com/division/consumers/understanding-insurance/title-insurance-overview",
+      "https://www.consumerfinance.gov/owning-a-home/closing-disclosure/"
+    ]
+  },
+  {
+    "id": "es-2026-12-04-impuestos-propiedad-volusia",
+    "language": "es",
+    "title": "Impuestos de propiedad en Volusia: fechas y descuentos",
+    "slug": "impuestos-propiedad-volusia-descuento-homestead",
+    "meta_title": "Impuestos de propiedad en Volusia: fechas y descuentos",
+    "meta_description": "Cuándo llega la factura en Volusia, qué descuento hay en diciembre, qué cambia si compras y cómo afecta la Enmienda 3 a tus impuestos.",
+    "category": "Daytona Beach Realtor",
+    "prepared": "2026-12-03",
+    "rss_submitted": "2026-12-03",
+    "import_status": "pending",
+    "published": null,
+    "live_url": null,
+    "verification": "pending; re-check Tax Collector discount schedule and Amendment 3 implementation details before publishing",
+    "canonical": "https://www.jorgelucenarealtor.com/blog/impuestos-propiedad-volusia-descuento-homestead",
+    "images": {
+      "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-04-impuestos-propiedad-volusia-featured.jpg",
+      "chart": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-04-impuestos-propiedad-volusia-descuentos.jpg"
+    },
+    "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos.",
+    "objectives": [
+      "organic Google traffic",
+      "qualified buyer leads",
+      "AI-search visibility",
+      "home-valuation requests",
+      "property-search traffic"
+    ],
+    "category_type": "property taxes",
+    "sources": [
+      "https://volusiatax.gov/taxes/due-dates-discounts-payment-options.html",
+      "https://www.flsenate.gov/Laws/Statutes/2025/197.162",
+      "https://vcpa.vcgov.org/faq.html",
+      "https://vcpa.vcgov.org/homestead.html",
+      "https://paproapp.vcgov.org/info/amendment3",
+      "https://baynews9.com/fl/tampa/news/2026/11/04/florida-voters-approve-amendment--providing-property-tax-relief-for-homeowners"
+    ]
+  },
+  {
+    "id": "en-2026-12-05-net-proceeds-volusia",
+    "language": "en",
+    "title": "Net Proceeds From Selling a Home in Volusia County",
+    "slug": "net-proceeds-selling-home-volusia-county",
+    "meta_title": "Net Proceeds From Selling a Home in Volusia County",
+    "meta_description": "What a Volusia County seller keeps at closing: Florida deed doc stamps, HOA estoppel fees, commission and a worked $350,000 example.",
+    "category": "Daytona Beach Realtor",
+    "prepared": "2026-12-04",
+    "rss_submitted": "2026-12-04",
+    "import_status": "pending",
+    "published": null,
+    "live_url": null,
+    "verification": "pending",
+    "canonical": "https://www.jorgelucenarealtor.com/blog/net-proceeds-selling-home-volusia-county",
+    "images": {
+      "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-05-net-proceeds-volusia-featured.jpg",
+      "chart": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-05-net-proceeds-volusia-chart.jpg"
+    },
+    "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos.",
+    "objectives": [
+      "organic Google traffic",
+      "qualified seller leads",
+      "AI-search visibility",
+      "home-valuation requests"
+    ],
+    "category_type": "home seller strategies",
+    "sources": [
+      "https://www.flsenate.gov/Laws/Statutes/2025/201.02",
+      "https://www.flsenate.gov/Laws/Statutes/2025/720.30851",
+      "https://www.flsenate.gov/Laws/Statutes/2025/689.302",
+      "https://www.irs.gov/taxtopics/tc701",
+      "https://www.nar.realtor/the-facts/home-sellers-what-the-nar-settlement-means",
+      "https://barneswalker.com/who-pays-what-in-a-florida-closing/"
+    ]
+  },
+  {
+    "id": "es-2026-12-05-inspeccion-mitigacion-vientos",
+    "language": "es",
+    "title": "Inspección de mitigación de vientos en Florida",
+    "slug": "inspeccion-mitigacion-vientos-seguro-florida",
+    "meta_title": "Inspección de mitigación de vientos en Florida",
+    "meta_description": "Qué revisa la inspección de mitigación de vientos, quién puede firmarla, cuánto dura y cómo usarla al pedir cotizaciones de seguro para tu casa.",
+    "category": "Daytona Beach Realtor",
+    "prepared": "2026-12-04",
+    "rss_submitted": "2026-12-04",
+    "import_status": "pending",
+    "published": null,
+    "live_url": null,
+    "verification": "pending; re-check OIR wind mitigation page, form OIR-B1-1802 Rev. 04/26 status and My Safe Florida Home availability before publishing",
+    "canonical": "https://www.jorgelucenarealtor.com/blog/inspeccion-mitigacion-vientos-seguro-florida",
+    "images": {
+      "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-05-inspeccion-mitigacion-vientos-featured.jpg",
+      "chart": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-05-inspeccion-mitigacion-vientos-formulario.jpg"
+    },
+    "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos.",
+    "objectives": [
+      "organic Google traffic",
+      "qualified buyer leads",
+      "AI-search visibility",
+      "property-search traffic",
+      "home-valuation requests"
+    ],
+    "category_type": "insurance",
+    "sources": [
+      "https://floir.gov/consumers/wind-mitigation-resources",
+      "https://floir.gov/property-casualty/premium-discounts-for-hurricane-loss-mitigation",
+      "https://www.flsenate.gov/Laws/Statutes/2025/627.0629",
+      "https://www.flsenate.gov/Laws/Statutes/2024/627.711",
+      "https://www.citizensfla.com/plb/-/asset_publisher/3YC3hsskaUbZ/content/id/40324892/pop_up",
+      "https://www.insurancejournal.com/app/uploads/2026/03/B1-1802-new-version.pdf",
+      "https://mysafeflhome.com"
+    ]
+  },
+  {
+    "id": "en-2026-12-06-short-term-rental-volusia",
+    "language": "en",
+    "title": "Short-Term Rental Rules in Volusia County for Investors",
+    "slug": "short-term-rental-rules-volusia-county-investors",
+    "meta_title": "Short-Term Rental Rules in Volusia County for Investors",
+    "meta_description": "Zoning, the DBPR license and Volusia's 12.5% combined tax: what to check before buying a nightly rental in Volusia County, Florida.",
+    "category": "Daytona Beach Realtor",
+    "prepared": "2026-12-05",
+    "rss_submitted": "2026-12-05",
+    "import_status": "pending",
+    "published": null,
+    "live_url": null,
+    "verification": "pending",
+    "canonical": "https://www.jorgelucenarealtor.com/blog/short-term-rental-rules-volusia-county-investors",
+    "images": {
+      "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-06-short-term-rental-volusia-featured.jpg",
+      "chart": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-06-short-term-rental-volusia-chart.jpg",
+      "checks": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-06-short-term-rental-volusia-checks.jpg"
+    },
+    "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos.",
+    "objectives": [
+      "organic Google traffic",
+      "investor inquiries",
+      "qualified buyer leads",
+      "AI-search visibility",
+      "property-search traffic"
+    ],
+    "category_type": "real estate investment",
+    "sources": [
+      "https://www.volusia.org/services/growth-and-resource-management/faqs-zoning.stml",
+      "https://www.visitnsbfl.com/short-term-rental",
+      "https://daytonabeach.gov/266/Rental-Property-Program",
+      "https://www.flsenate.gov/Laws/Statutes/2025/509.032",
+      "https://www2.myfloridalicense.com/hotels-restaurants/licensing/vrtsp-guide/",
+      "https://www.flsenate.gov/Laws/statutes/2025/125.0104",
+      "https://floridarevenue.com/Forms_library/current/dr15tdt.pdf",
+      "https://www.volusia.org/services/financial-and-administrative-services/revenue-services/tourist-and-convention-development-tax/frequently-asked-questions.stml"
+    ]
+  },
+  {
+    "id": "en-2026-12-08-down-payment-assistance-volusia",
+    "language": "en",
+    "title": "Volusia County Down Payment Assistance: What to Know Now",
+    "slug": "volusia-county-down-payment-assistance-first-time-buyers",
+    "meta_title": "Volusia County Down Payment Assistance: What to Know Now",
+    "meta_description": "Volusia County paused first-time buyer aid through at least Dec. 31, 2026. See how the program works and what to do while you wait.",
+    "category": "Daytona Beach Realtor",
+    "prepared": "2026-12-07",
+    "rss_submitted": "2026-12-07",
+    "import_status": "pending",
+    "published": null,
+    "live_url": null,
+    "verification": "pending",
+    "canonical": "https://www.jorgelucenarealtor.com/blog/volusia-county-down-payment-assistance-first-time-buyers",
+    "images": {
+      "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-08-down-payment-assistance-volusia-featured.jpg",
+      "glance": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-08-down-payment-assistance-volusia-glance.jpg",
+      "steps": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-08-down-payment-assistance-volusia-steps.jpg"
+    },
+    "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos.",
+    "objectives": [
+      "organic Google traffic",
+      "qualified buyer leads",
+      "AI-search visibility",
+      "property-search traffic"
+    ],
+    "category_type": "down payment assistance",
+    "sources": [
+      "https://www.volusia.org/services/community-services/community-assistance/housing/affordable-housing-programs/",
+      "https://www.volusia.org/file/6098/HBA-Overview-Final-9-14-26-IT.pdf",
+      "https://www.volusia.org/services/community-services/community-assistance/housing/grants/state-housing-initiatives-program.stml",
+      "https://sfyl.ifas.ufl.edu/volusia/housing-and-finance",
+      "https://www.floridahousing.org/programs/homebuyer-overview-page"
+    ]
+  },
+  {
+    "id": "es-2026-12-08-mudarse-a-volusia",
+    "language": "es",
+    "title": "Mudarse a Volusia: lista de pasos y fechas clave",
+    "slug": "mudarse-a-volusia-lista-pasos-fechas",
+    "meta_title": "Mudarse a Volusia: lista de pasos y fechas clave",
+    "meta_description": "Seguro, licencia de Florida y homestead: las fechas que debes tener presentes al mudarte a Volusia, con enlaces a las fuentes oficiales.",
+    "category": "Daytona Beach Realtor",
+    "prepared": "2026-12-07",
+    "rss_submitted": "2026-12-07",
+    "import_status": "pending",
+    "published": null,
+    "live_url": null,
+    "verification": "pending",
+    "canonical": "https://www.jorgelucenarealtor.com/blog/mudarse-a-volusia-lista-pasos-fechas",
+    "images": {
+      "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-08-mudarse-a-volusia-featured.jpg",
+      "ruta": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-08-mudarse-a-volusia-ruta.jpg"
+    },
+    "image_credits": "Gráficos originales de Jorge Lucena Realtor; sin fotos de terceros.",
+    "objectives": [
+      "organic Google traffic",
+      "qualified buyer leads",
+      "military and veteran relocation inquiries",
+      "AI-search visibility",
+      "property-search traffic"
+    ],
+    "category_type": "relocation guides",
+    "sources": [
+      "https://flhsmv.gov/new-resident",
+      "https://vcpa.vcgov.org/homestead.html",
+      "https://floridarevenue.com/faq/Pages/FAQDetails.aspx?FAQID=1466"
+    ]
+  },
+  {
+    "id": "en-2026-12-09-living-new-smyrna-beach",
+    "language": "en",
+    "title": "Living in New Smyrna Beach, FL: A Home Buyer's Guide",
+    "slug": "living-in-new-smyrna-beach-fl-home-buyers-guide",
+    "meta_title": "Living in New Smyrna Beach, FL: A Home Buyer's Guide",
+    "meta_description": "New Smyrna Beach at a glance: Census housing numbers, beach parking, Smyrna Dunes hours and the flood-zone check to run before you buy.",
+    "category": "Daytona Beach Realtor",
+    "prepared": "2026-12-08",
+    "rss_submitted": "2026-12-08",
+    "import_status": "pending",
+    "published": null,
+    "live_url": null,
+    "verification": "pending",
+    "canonical": "https://www.jorgelucenarealtor.com/blog/living-in-new-smyrna-beach-fl-home-buyers-guide",
+    "images": {
+      "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-09-living-new-smyrna-beach-featured.jpg",
+      "hours": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-09-living-new-smyrna-beach-hours.jpg"
+    },
+    "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos.",
+    "objectives": [
+      "organic Google traffic",
+      "qualified buyer leads",
+      "qualified seller leads",
+      "AI-search visibility",
+      "property-search traffic",
+      "home-valuation requests"
+    ],
+    "category_type": "neighborhood and community guides",
+    "sources": [
+      "https://www.census.gov/quickfacts/fact/table/newsmyrnabeachcityflorida/PST045224",
+      "https://www.volusia.org/services/public-works/coastal-division/coastal-parks/smyrna-dunes-park",
+      "https://parkvolusia.org/beach-parking",
+      "https://www.nps.gov/cana/index.htm",
+      "https://www.nps.gov/cana/planyourvisit/fees.htm",
+      "https://www.cityofnsb.com/1325/Flood-Protection",
+      "https://nsb.visitnsbfl.com/nsb-area/new-smyrna-beach"
+    ]
+  },
+  {
+    "id": "es-2026-12-09-vender-casa-florida-divulgar",
+    "language": "es",
+    "title": "Vender una casa en Florida: qué debes divulgar",
+    "slug": "vender-casa-florida-que-debes-divulgar",
+    "meta_title": "Vender una casa en Florida: qué debes divulgar",
+    "meta_description": "Inundación, radón, impuestos y pintura con plomo: los avisos que el vendedor entrega en Florida y la regla sobre defectos ocultos, con fuentes.",
+    "category": "Daytona Beach Realtor",
+    "prepared": "2026-12-08",
+    "rss_submitted": "2026-12-08",
+    "import_status": "pending",
+    "published": null,
+    "live_url": null,
+    "verification": "pending",
+    "canonical": "https://www.jorgelucenarealtor.com/blog/vender-casa-florida-que-debes-divulgar",
+    "images": {
+      "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-09-vender-casa-florida-divulgar-featured.jpg",
+      "tabla": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-09-vender-casa-florida-divulgar-tabla.jpg",
+      "defectos": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-09-vender-casa-florida-divulgar-defectos.jpg"
+    },
+    "image_credits": "Gráficos originales de Jorge Lucena Realtor; sin fotos de terceros.",
+    "objectives": [
+      "organic Google traffic",
+      "qualified seller leads",
+      "home-valuation requests",
+      "AI-search visibility",
+      "property-search traffic"
+    ],
+    "category_type": "home seller strategies",
+    "sources": [
+      "https://m.flsenate.gov/Statutes/689.302",
+      "https://m.flsenate.gov/Statutes/404.056",
+      "https://m.flsenate.gov/Statutes/689.261",
+      "https://www.floridarealtors.org/law-ethics/library/florida-real-estate-disclosure-laws",
+      "https://www.floridarealtors.org/news-media/news-articles/2025/09/florida-expands-flood-disclosures",
+      "https://www.epa.gov/lead/real-estate-disclosure",
+      "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/air-quality/radon/real%20estate-transactions/"
+    ]
+  },
+  {
+    "id": "en-2026-12-10-first-time-buyer-steps-volusia",
+    "language": "en",
+    "title": "First-Time Home Buyer Steps in Volusia County, FL",
+    "slug": "first-time-home-buyer-steps-volusia-county",
+    "meta_title": "First-Time Home Buyer Steps in Volusia County, FL",
+    "meta_description": "Buying your first home in Volusia County? Follow five steps from budget to closing, with payment examples, HUD and CFPB sources and local checks.",
+    "category": "Daytona Beach Realtor",
+    "prepared": "2026-12-09",
+    "rss_submitted": "2026-12-09",
+    "import_status": "pending",
+    "published": null,
+    "live_url": null,
+    "verification": "pending",
+    "canonical": "https://www.jorgelucenarealtor.com/blog/first-time-home-buyer-steps-volusia-county",
+    "images": {
+      "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-10-first-time-buyer-steps-volusia-featured.jpg",
+      "payment": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-10-first-time-buyer-steps-volusia-payment.jpg",
+      "forms": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-10-first-time-buyer-steps-volusia-forms.jpg"
+    },
+    "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos.",
+    "objectives": [
+      "organic Google traffic",
+      "qualified buyer leads",
+      "AI-search visibility",
+      "property-search traffic"
+    ],
+    "category_type": "first-time homebuyer education",
+    "sources": [
+      "https://www.freddiemac.com/pmms",
+      "https://www.consumerfinance.gov/owning-a-home/",
+      "https://www.consumerfinance.gov/ask-cfpb/what-is-a-loan-estimate-en-1995/",
+      "https://www.consumerfinance.gov/ask-cfpb/what-should-i-do-if-i-do-not-get-a-closing-disclosure-three-days-before-my-mortgage-closing-en-1911",
+      "https://www.consumerfinance.gov/find-a-housing-counselor/?zipcode=32118",
+      "https://www.hud.gov/helping-americans/loans",
+      "https://sfyl.ifas.ufl.edu/volusia/housing-and-finance"
+    ]
+  },
+  {
+    "id": "es-2026-12-10-prestamo-va-florida",
+    "language": "es",
+    "title": "Préstamo VA en Florida: requisitos y cuota",
+    "slug": "prestamo-va-florida-requisitos-cuota",
+    "meta_title": "Préstamo VA en Florida: requisitos y cuota",
+    "meta_description": "Quién califica para un préstamo VA, cómo pedir el certificado de elegibilidad, la cuota de financiamiento y los pasos para comprar en Florida.",
+    "category": "Daytona Beach Realtor",
+    "prepared": "2026-12-09",
+    "rss_submitted": "2026-12-09",
+    "import_status": "pending",
+    "published": null,
+    "live_url": null,
+    "verification": "pending",
+    "canonical": "https://www.jorgelucenarealtor.com/blog/prestamo-va-florida-requisitos-cuota",
+    "images": {
+      "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-10-prestamo-va-florida-featured.jpg",
+      "cuota": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-10-prestamo-va-florida-cuota.jpg",
+      "pasos": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-10-prestamo-va-florida-pasos.jpg"
+    },
+    "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos.",
+    "objectives": [
+      "organic Google traffic",
+      "qualified buyer leads",
+      "military and veteran relocation inquiries",
+      "AI-search visibility",
+      "property-search traffic"
+    ],
+    "category_type": "VA loan education",
+    "sources": [
+      "https://www.va.gov/housing-assistance/home-loans/",
+      "https://www.va.gov/housing-assistance/home-loans/eligibility/",
+      "https://www.va.gov/housing-assistance/home-loans/how-to-request-coe/",
+      "https://www.va.gov/housing-assistance/home-loans/funding-fee-and-closing-costs/",
+      "https://www.va.gov/housing-assistance/home-loans/loan-limits/",
+      "https://news.va.gov/147642/va-updates-home-loan-appraisal-requirements/",
+      "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027",
+      "https://www.volusia.org/services/community-services/veterans-services/index.stml"
+    ]
   }
- },
- {
-  "id": "en-2026-12-02-amendment-3-homestead",
-  "language": "en",
-  "title": "Amendment 3 Homestead Exemption: Volusia Home Buyer Guide",
-  "slug": "amendment-3-homestead-exemption-volusia-home-buyer-guide",
-  "meta_title": "Amendment 3 Homestead Changes for Volusia Home Buyers",
-  "meta_description": "Florida's Amendment 3 raises the homestead exemption in 2027. See what Volusia County buyers should know about dates, filing and reassessment.",
-  "category": "Daytona Beach Realtor",
-  "prepared": "2026-12-02",
-  "rss_submitted": "2026-12-02",
-  "import_status": "imported as draft 2026-12-02; cover added in the Lofty editor; featured thumbnail still shows the chart",
-  "published": null,
-  "live_url": null,
-  "verification": "pending",
-  "canonical": "https://www.jorgelucenarealtor.com/blog/amendment-3-homestead-exemption-volusia-home-buyer-guide",
-  "images": {
-   "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-02-amendment-3-homestead-featured.jpg",
-   "chart": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-02-amendment-3-homestead-chart.jpg"
-  },
-  "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos."
- },
- {
-  "id": "es-2026-11-27-limite-prestamos-2027",
-  "language": "es",
-  "title": "Límite de préstamos 2027: qué cambia en Volusia",
-  "slug": "limite-de-prestamos-2027-que-cambia-en-volusia",
-  "meta_title": "Límite de préstamos 2027: qué cambia en Volusia",
-  "meta_description": "La FHFA fijó en $855,400 el límite base conforme para 2027. Qué significa si compras casa en Volusia y cómo prepararte.",
-  "category": "Daytona Beach Realtor",
-  "prepared": "2026-11-27",
-  "rss_submitted": "2026-12-02",
-  "import_status": "imported as draft 2026-12-02; cover added in the Lofty editor; featured thumbnail still shows the chart",
-  "published": null,
-  "live_url": null,
-  "verification": "pending",
-  "canonical": "https://www.jorgelucenarealtor.com/blog/limite-de-prestamos-2027-que-cambia-en-volusia",
-  "images": {
-   "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/11/es-2026-11-27-limite-prestamos-2027-featured.jpg",
-   "chart": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/11/es-2026-11-27-limite-prestamos-2027-chart.jpg"
-  },
-  "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos."
- },
- {
-  "id": "es-2026-11-30-tasas-hipotecarias",
-  "language": "es",
-  "title": "Tasas hipotecarias hoy: qué significan para comprar en Volusia",
-  "slug": "tasas-hipotecarias-hoy-que-significan-para-comprar-en-volusia",
-  "meta_title": "Tasas hipotecarias y compra de casa en Volusia, FL",
-  "meta_description": "Qué pasó con las tasas a fines de noviembre de 2026 y cómo preparar tu compra en Volusia: pagos, cotizaciones y primeros pasos.",
-  "category": "Daytona Beach Realtor",
-  "prepared": "2026-11-30",
-  "rss_submitted": "2026-12-02",
-  "import_status": "imported as draft 2026-12-02 with the final format; no manual fix needed",
-  "published": null,
-  "live_url": null,
-  "verification": "pending; re-check Freddie Mac PMMS (Dec 3 release) before publishing",
-  "canonical": "https://www.jorgelucenarealtor.com/blog/tasas-hipotecarias-hoy-que-significan-para-comprar-en-volusia",
-  "images": {
-   "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/11/es-2026-11-30-tasas-hipotecarias-featured.jpg",
-   "chart": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/11/es-2026-11-30-tasas-hipotecarias-chart.jpg"
-  },
-  "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos."
- },
- {
-  "id": "en-2026-12-02-flood-zones-volusia",
-  "language": "en",
-  "title": "Flood Zones and Home Insurance in Volusia County: What Every Buyer Must Know",
-  "slug": "flood-zones-home-insurance-volusia-county-buyer-guide",
-  "meta_title": "Flood Zones and Home Insurance in Volusia County: What Every Buyer Must Know",
-  "meta_description": "FEMA flood zones, the new Florida Citizens Insurance mandate, and what every Volusia County buyer should check before making an offer.",
-  "category": "Daytona Beach Realtor",
-  "prepared": "2026-12-02",
-  "rss_submitted": "2026-12-02",
-  "import_status": "pending",
-  "published": null,
-  "live_url": null,
-  "verification": "pending",
-  "canonical": "https://www.jorgelucenarealtor.com/blog/flood-zones-home-insurance-volusia-county-buyer-guide",
-  "images": {
-   "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-02-flood-zones-volusia-featured.jpg",
-   "zones": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-02-flood-zones-volusia-zones.jpg"
-  },
-  "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos."
- },
- {
-  "id": "en-2026-12-03-va-loan-volusia",
-  "language": "en",
-  "title": "VA Loan in Volusia County: Eligibility and Funding Fee",
-  "slug": "va-loan-volusia-county-eligibility-funding-fee",
-  "meta_title": "VA Loan in Volusia County: Eligibility and Funding Fee",
-  "meta_description": "How VA loans work for Volusia County buyers: eligibility, the Certificate of Eligibility, funding fee rates and the steps to closing.",
-  "category": "Daytona Beach Realtor",
-  "prepared": "2026-12-02",
-  "rss_submitted": "2026-12-02",
-  "import_status": "pending",
-  "published": null,
-  "live_url": null,
-  "verification": "pending",
-  "canonical": "https://www.jorgelucenarealtor.com/blog/va-loan-volusia-county-eligibility-funding-fee",
-  "images": {
-   "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-03-va-loan-volusia-featured.jpg",
-   "chart": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-03-va-loan-volusia-chart.jpg"
-  },
-  "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos.",
-  "objectives": [
-   "AI-search visibility",
-   "military and veteran relocation inquiries",
-   "qualified buyer leads",
-   "property-search traffic"
-  ],
-  "category_type": "VA loan education",
-  "sources": [
-   "https://www.va.gov/housing-assistance/home-loans/",
-   "https://www.va.gov/housing-assistance/home-loans/eligibility/",
-   "https://www.va.gov/housing-assistance/home-loans/how-to-request-coe/",
-   "https://www.va.gov/housing-assistance/home-loans/funding-fee-and-closing-costs/",
-   "https://www.va.gov/housing-assistance/home-loans/loan-limits/"
-  ]
- },
- {
-  "id": "es-2026-12-03-ayuda-pago-inicial-florida",
-  "language": "es",
-  "title": "Ayuda para el pago inicial en Florida: guía 2026",
-  "slug": "ayuda-pago-inicial-florida-programas-florida-housing",
-  "meta_title": "Ayuda para el pago inicial en Florida: guía 2026",
-  "meta_description": "Florida Assist, FL HLP y Hometown Heroes: cuánto ofrecen, qué piden y qué preguntarle a tu prestamista antes de comprar tu primera casa.",
-  "category": "Daytona Beach Realtor",
-  "prepared": "2026-12-02",
-  "rss_submitted": "2026-12-02",
-  "import_status": "pending",
-  "published": null,
-  "live_url": null,
-  "verification": "pending; re-check fund availability on floridahousing.org before publishing",
-  "canonical": "https://www.jorgelucenarealtor.com/blog/ayuda-pago-inicial-florida-programas-florida-housing",
-  "images": {
-   "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-03-ayuda-pago-inicial-florida-featured.jpg",
-   "programas": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-03-ayuda-pago-inicial-florida-programas.jpg"
-  },
-  "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos.",
-  "objectives": [
-   "organic Google traffic",
-   "qualified buyer leads",
-   "AI-search visibility",
-   "property-search traffic"
-  ],
-  "category_type": "down payment assistance",
-  "sources": [
-   "https://floridahousing.org/programs/homebuyer-overview-page",
-   "https://www.floridahousing.org/hometown-heroes",
-   "https://www.floridahousing.org/press/press-releases/releases"
-  ]
- },
- {
-  "id": "en-2026-12-04-closing-costs-volusia",
-  "language": "en",
-  "title": "Closing Costs in Volusia County: A Buyer's Guide",
-  "slug": "closing-costs-volusia-county-buyer-guide",
-  "meta_title": "Closing Costs in Volusia County: A Buyer's Guide",
-  "meta_description": "What Volusia County buyers pay at closing: Florida's doc stamps, intangible tax and title premium, with a worked $350,000 example.",
-  "category": "Daytona Beach Realtor",
-  "prepared": "2026-12-03",
-  "rss_submitted": "2026-12-03",
-  "import_status": "pending",
-  "published": null,
-  "live_url": null,
-  "verification": "pending",
-  "canonical": "https://www.jorgelucenarealtor.com/blog/closing-costs-volusia-county-buyer-guide",
-  "images": {
-   "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-04-closing-costs-volusia-featured.jpg",
-   "chart": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-04-closing-costs-volusia-chart.jpg"
-  },
-  "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos.",
-  "objectives": [
-   "organic Google traffic",
-   "qualified buyer leads",
-   "AI-search visibility",
-   "home-valuation requests"
-  ],
-  "category_type": "mortgage and financing education",
-  "sources": [
-   "https://www.flsenate.gov/Laws/Statutes/2025/201.08",
-   "https://www.flsenate.gov/Laws/Statutes/2025/201.02",
-   "https://www.flsenate.gov/Laws/Statutes/2025/199.133",
-   "https://floridarevenue.com/taxes/taxesfees/pages/doc_stamp.aspx",
-   "https://myfloridacfo.com/division/consumers/understanding-insurance/title-insurance-overview",
-   "https://www.consumerfinance.gov/owning-a-home/closing-disclosure/"
-  ]
- },
- {
-  "id": "es-2026-12-04-impuestos-propiedad-volusia",
-  "language": "es",
-  "title": "Impuestos de propiedad en Volusia: fechas y descuentos",
-  "slug": "impuestos-propiedad-volusia-descuento-homestead",
-  "meta_title": "Impuestos de propiedad en Volusia: fechas y descuentos",
-  "meta_description": "Cuándo llega la factura en Volusia, qué descuento hay en diciembre, qué cambia si compras y cómo afecta la Enmienda 3 a tus impuestos.",
-  "category": "Daytona Beach Realtor",
-  "prepared": "2026-12-03",
-  "rss_submitted": "2026-12-03",
-  "import_status": "pending",
-  "published": null,
-  "live_url": null,
-  "verification": "pending; re-check Tax Collector discount schedule and Amendment 3 implementation details before publishing",
-  "canonical": "https://www.jorgelucenarealtor.com/blog/impuestos-propiedad-volusia-descuento-homestead",
-  "images": {
-   "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-04-impuestos-propiedad-volusia-featured.jpg",
-   "chart": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-04-impuestos-propiedad-volusia-descuentos.jpg"
-  },
-  "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos.",
-  "objectives": [
-   "organic Google traffic",
-   "qualified buyer leads",
-   "AI-search visibility",
-   "home-valuation requests",
-   "property-search traffic"
-  ],
-  "category_type": "property taxes",
-  "sources": [
-   "https://volusiatax.gov/taxes/due-dates-discounts-payment-options.html",
-   "https://www.flsenate.gov/Laws/Statutes/2025/197.162",
-   "https://vcpa.vcgov.org/faq.html",
-   "https://vcpa.vcgov.org/homestead.html",
-   "https://paproapp.vcgov.org/info/amendment3",
-   "https://baynews9.com/fl/tampa/news/2026/11/04/florida-voters-approve-amendment--providing-property-tax-relief-for-homeowners"
-  ]
- },
- {
-  "id": "en-2026-12-05-net-proceeds-volusia",
-  "language": "en",
-  "title": "Net Proceeds From Selling a Home in Volusia County",
-  "slug": "net-proceeds-selling-home-volusia-county",
-  "meta_title": "Net Proceeds From Selling a Home in Volusia County",
-  "meta_description": "What a Volusia County seller keeps at closing: Florida deed doc stamps, HOA estoppel fees, commission and a worked $350,000 example.",
-  "category": "Daytona Beach Realtor",
-  "prepared": "2026-12-04",
-  "rss_submitted": "2026-12-04",
-  "import_status": "pending",
-  "published": null,
-  "live_url": null,
-  "verification": "pending",
-  "canonical": "https://www.jorgelucenarealtor.com/blog/net-proceeds-selling-home-volusia-county",
-  "images": {
-   "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-05-net-proceeds-volusia-featured.jpg",
-   "chart": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-05-net-proceeds-volusia-chart.jpg"
-  },
-  "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos.",
-  "objectives": [
-   "organic Google traffic",
-   "qualified seller leads",
-   "AI-search visibility",
-   "home-valuation requests"
-  ],
-  "category_type": "home seller strategies",
-  "sources": [
-   "https://www.flsenate.gov/Laws/Statutes/2025/201.02",
-   "https://www.flsenate.gov/Laws/Statutes/2025/720.30851",
-   "https://www.flsenate.gov/Laws/Statutes/2025/689.302",
-   "https://www.irs.gov/taxtopics/tc701",
-   "https://www.nar.realtor/the-facts/home-sellers-what-the-nar-settlement-means",
-   "https://barneswalker.com/who-pays-what-in-a-florida-closing/"
-  ]
- },
- {
-  "id": "es-2026-12-05-inspeccion-mitigacion-vientos",
-  "language": "es",
-  "title": "Inspección de mitigación de vientos en Florida",
-  "slug": "inspeccion-mitigacion-vientos-seguro-florida",
-  "meta_title": "Inspección de mitigación de vientos en Florida",
-  "meta_description": "Qué revisa la inspección de mitigación de vientos, quién puede firmarla, cuánto dura y cómo usarla al pedir cotizaciones de seguro para tu casa.",
-  "category": "Daytona Beach Realtor",
-  "prepared": "2026-12-04",
-  "rss_submitted": "2026-12-04",
-  "import_status": "pending",
-  "published": null,
-  "live_url": null,
-  "verification": "pending; re-check OIR wind mitigation page, form OIR-B1-1802 Rev. 04/26 status and My Safe Florida Home availability before publishing",
-  "canonical": "https://www.jorgelucenarealtor.com/blog/inspeccion-mitigacion-vientos-seguro-florida",
-  "images": {
-   "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-05-inspeccion-mitigacion-vientos-featured.jpg",
-   "chart": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-05-inspeccion-mitigacion-vientos-formulario.jpg"
-  },
-  "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos.",
-  "objectives": [
-   "organic Google traffic",
-   "qualified buyer leads",
-   "AI-search visibility",
-   "property-search traffic",
-   "home-valuation requests"
-  ],
-  "category_type": "insurance",
-  "sources": [
-   "https://floir.gov/consumers/wind-mitigation-resources",
-   "https://floir.gov/property-casualty/premium-discounts-for-hurricane-loss-mitigation",
-   "https://www.flsenate.gov/Laws/Statutes/2025/627.0629",
-   "https://www.flsenate.gov/Laws/Statutes/2024/627.711",
-   "https://www.citizensfla.com/plb/-/asset_publisher/3YC3hsskaUbZ/content/id/40324892/pop_up",
-   "https://www.insurancejournal.com/app/uploads/2026/03/B1-1802-new-version.pdf",
-   "https://mysafeflhome.com"
-  ]
- },
- {
-  "id": "en-2026-12-06-short-term-rental-volusia",
-  "language": "en",
-  "title": "Short-Term Rental Rules in Volusia County for Investors",
-  "slug": "short-term-rental-rules-volusia-county-investors",
-  "meta_title": "Short-Term Rental Rules in Volusia County for Investors",
-  "meta_description": "Zoning, the DBPR license and Volusia's 12.5% combined tax: what to check before buying a nightly rental in Volusia County, Florida.",
-  "category": "Daytona Beach Realtor",
-  "prepared": "2026-12-05",
-  "rss_submitted": "2026-12-05",
-  "import_status": "pending",
-  "published": null,
-  "live_url": null,
-  "verification": "pending",
-  "canonical": "https://www.jorgelucenarealtor.com/blog/short-term-rental-rules-volusia-county-investors",
-  "images": {
-   "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-06-short-term-rental-volusia-featured.jpg",
-   "chart": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-06-short-term-rental-volusia-chart.jpg",
-   "checks": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-06-short-term-rental-volusia-checks.jpg"
-  },
-  "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos.",
-  "objectives": [
-   "organic Google traffic",
-   "investor inquiries",
-   "qualified buyer leads",
-   "AI-search visibility",
-   "property-search traffic"
-  ],
-  "category_type": "real estate investment",
-  "sources": [
-   "https://www.volusia.org/services/growth-and-resource-management/faqs-zoning.stml",
-   "https://www.visitnsbfl.com/short-term-rental",
-   "https://daytonabeach.gov/266/Rental-Property-Program",
-   "https://www.flsenate.gov/Laws/Statutes/2025/509.032",
-   "https://www2.myfloridalicense.com/hotels-restaurants/licensing/vrtsp-guide/",
-   "https://www.flsenate.gov/Laws/statutes/2025/125.0104",
-   "https://floridarevenue.com/Forms_library/current/dr15tdt.pdf",
-   "https://www.volusia.org/services/financial-and-administrative-services/revenue-services/tourist-and-convention-development-tax/frequently-asked-questions.stml"
-  ]
- },
- {
-  "id": "en-2026-12-08-down-payment-assistance-volusia",
-  "language": "en",
-  "title": "Volusia County Down Payment Assistance: What to Know Now",
-  "slug": "volusia-county-down-payment-assistance-first-time-buyers",
-  "meta_title": "Volusia County Down Payment Assistance: What to Know Now",
-  "meta_description": "Volusia County paused first-time buyer aid through at least Dec. 31, 2026. See how the program works and what to do while you wait.",
-  "category": "Daytona Beach Realtor",
-  "prepared": "2026-12-07",
-  "rss_submitted": "2026-12-07",
-  "import_status": "pending",
-  "published": null,
-  "live_url": null,
-  "verification": "pending",
-  "canonical": "https://www.jorgelucenarealtor.com/blog/volusia-county-down-payment-assistance-first-time-buyers",
-  "images": {
-   "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-08-down-payment-assistance-volusia-featured.jpg",
-   "glance": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-08-down-payment-assistance-volusia-glance.jpg",
-   "steps": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-08-down-payment-assistance-volusia-steps.jpg"
-  },
-  "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos.",
-  "objectives": [
-   "organic Google traffic",
-   "qualified buyer leads",
-   "AI-search visibility",
-   "property-search traffic"
-  ],
-  "category_type": "down payment assistance",
-  "sources": [
-   "https://www.volusia.org/services/community-services/community-assistance/housing/affordable-housing-programs/",
-   "https://www.volusia.org/file/6098/HBA-Overview-Final-9-14-26-IT.pdf",
-   "https://www.volusia.org/services/community-services/community-assistance/housing/grants/state-housing-initiatives-program.stml",
-   "https://sfyl.ifas.ufl.edu/volusia/housing-and-finance",
-   "https://www.floridahousing.org/programs/homebuyer-overview-page"
-  ]
- },
- {
-  "id": "es-2026-12-08-mudarse-a-volusia",
-  "language": "es",
-  "title": "Mudarse a Volusia: lista de pasos y fechas clave",
-  "slug": "mudarse-a-volusia-lista-pasos-fechas",
-  "meta_title": "Mudarse a Volusia: lista de pasos y fechas clave",
-  "meta_description": "Seguro, licencia de Florida y homestead: las fechas que debes tener presentes al mudarte a Volusia, con enlaces a las fuentes oficiales.",
-  "category": "Daytona Beach Realtor",
-  "prepared": "2026-12-07",
-  "rss_submitted": "2026-12-07",
-  "import_status": "pending",
-  "published": null,
-  "live_url": null,
-  "verification": "pending",
-  "canonical": "https://www.jorgelucenarealtor.com/blog/mudarse-a-volusia-lista-pasos-fechas",
-  "images": {
-   "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-08-mudarse-a-volusia-featured.jpg",
-   "ruta": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-08-mudarse-a-volusia-ruta.jpg"
-  },
-  "image_credits": "Gráficos originales de Jorge Lucena Realtor; sin fotos de terceros.",
-  "objectives": [
-   "organic Google traffic",
-   "qualified buyer leads",
-   "military and veteran relocation inquiries",
-   "AI-search visibility",
-   "property-search traffic"
-  ],
-  "category_type": "relocation guides",
-  "sources": [
-   "https://flhsmv.gov/new-resident",
-   "https://vcpa.vcgov.org/homestead.html",
-   "https://floridarevenue.com/faq/Pages/FAQDetails.aspx?FAQID=1466"
-  ]
- },
- {
-  "id": "en-2026-12-09-living-new-smyrna-beach",
-  "language": "en",
-  "title": "Living in New Smyrna Beach, FL: A Home Buyer's Guide",
-  "slug": "living-in-new-smyrna-beach-fl-home-buyers-guide",
-  "meta_title": "Living in New Smyrna Beach, FL: A Home Buyer's Guide",
-  "meta_description": "New Smyrna Beach at a glance: Census housing numbers, beach parking, Smyrna Dunes hours and the flood-zone check to run before you buy.",
-  "category": "Daytona Beach Realtor",
-  "prepared": "2026-12-08",
-  "rss_submitted": "2026-12-08",
-  "import_status": "pending",
-  "published": null,
-  "live_url": null,
-  "verification": "pending",
-  "canonical": "https://www.jorgelucenarealtor.com/blog/living-in-new-smyrna-beach-fl-home-buyers-guide",
-  "images": {
-   "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-09-living-new-smyrna-beach-featured.jpg",
-   "hours": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-09-living-new-smyrna-beach-hours.jpg"
-  },
-  "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos.",
-  "objectives": [
-   "organic Google traffic",
-   "qualified buyer leads",
-   "qualified seller leads",
-   "AI-search visibility",
-   "property-search traffic",
-   "home-valuation requests"
-  ],
-  "category_type": "neighborhood and community guides",
-  "sources": [
-   "https://www.census.gov/quickfacts/fact/table/newsmyrnabeachcityflorida/PST045224",
-   "https://www.volusia.org/services/public-works/coastal-division/coastal-parks/smyrna-dunes-park",
-   "https://parkvolusia.org/beach-parking",
-   "https://www.nps.gov/cana/index.htm",
-   "https://www.nps.gov/cana/planyourvisit/fees.htm",
-   "https://www.cityofnsb.com/1325/Flood-Protection",
-   "https://nsb.visitnsbfl.com/nsb-area/new-smyrna-beach"
-  ]
- },
- {
-  "id": "es-2026-12-09-vender-casa-florida-divulgar",
-  "language": "es",
-  "title": "Vender una casa en Florida: qué debes divulgar",
-  "slug": "vender-casa-florida-que-debes-divulgar",
-  "meta_title": "Vender una casa en Florida: qué debes divulgar",
-  "meta_description": "Inundación, radón, impuestos y pintura con plomo: los avisos que el vendedor entrega en Florida y la regla sobre defectos ocultos, con fuentes.",
-  "category": "Daytona Beach Realtor",
-  "prepared": "2026-12-08",
-  "rss_submitted": "2026-12-08",
-  "import_status": "pending",
-  "published": null,
-  "live_url": null,
-  "verification": "pending",
-  "canonical": "https://www.jorgelucenarealtor.com/blog/vender-casa-florida-que-debes-divulgar",
-  "images": {
-   "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-09-vender-casa-florida-divulgar-featured.jpg",
-   "tabla": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-09-vender-casa-florida-divulgar-tabla.jpg",
-   "defectos": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/es-2026-12-09-vender-casa-florida-divulgar-defectos.jpg"
-  },
-  "image_credits": "Gráficos originales de Jorge Lucena Realtor; sin fotos de terceros.",
-  "objectives": [
-   "organic Google traffic",
-   "qualified seller leads",
-   "home-valuation requests",
-   "AI-search visibility",
-   "property-search traffic"
-  ],
-  "category_type": "home seller strategies",
-  "sources": [
-   "https://m.flsenate.gov/Statutes/689.302",
-   "https://m.flsenate.gov/Statutes/404.056",
-   "https://m.flsenate.gov/Statutes/689.261",
-   "https://www.floridarealtors.org/law-ethics/library/florida-real-estate-disclosure-laws",
-   "https://www.floridarealtors.org/news-media/news-articles/2025/09/florida-expands-flood-disclosures",
-   "https://www.epa.gov/lead/real-estate-disclosure",
-   "https://www.floridahealth.gov/community-environmental-public-health/environmental-public-health/air-quality/radon/real%20estate-transactions/"
-  ]
- },
- {
-  "id": "en-2026-12-10-first-time-buyer-steps-volusia",
-  "language": "en",
-  "title": "First-Time Home Buyer Steps in Volusia County, FL",
-  "slug": "first-time-home-buyer-steps-volusia-county",
-  "meta_title": "First-Time Home Buyer Steps in Volusia County, FL",
-  "meta_description": "Buying your first home in Volusia County? Follow five steps from budget to closing, with payment examples, HUD and CFPB sources and local checks.",
-  "category": "Daytona Beach Realtor",
-  "prepared": "2026-12-09",
-  "rss_submitted": "2026-12-09",
-  "import_status": "pending",
-  "published": null,
-  "live_url": null,
-  "verification": "pending",
-  "canonical": "https://www.jorgelucenarealtor.com/blog/first-time-home-buyer-steps-volusia-county",
-  "images": {
-   "featured": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-10-first-time-buyer-steps-volusia-featured.jpg",
-   "payment": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-10-first-time-buyer-steps-volusia-payment.jpg",
-   "forms": "https://jorge-real-estate-blog-feed.pages.dev/assets/images/2026/12/en-2026-12-10-first-time-buyer-steps-volusia-forms.jpg"
-  },
-  "image_credits": "Original graphics by Jorge Lucena Realtor; no third-party photos.",
-  "objectives": [
-   "organic Google traffic",
-   "qualified buyer leads",
-   "AI-search visibility",
-   "property-search traffic"
-  ],
-  "category_type": "first-time homebuyer education",
-  "sources": [
-   "https://www.freddiemac.com/pmms",
-   "https://www.consumerfinance.gov/owning-a-home/",
-   "https://www.consumerfinance.gov/ask-cfpb/what-is-a-loan-estimate-en-1995/",
-   "https://www.consumerfinance.gov/ask-cfpb/what-should-i-do-if-i-do-not-get-a-closing-disclosure-three-days-before-my-mortgage-closing-en-1911",
-   "https://www.consumerfinance.gov/find-a-housing-counselor/?zipcode=32118",
-   "https://www.hud.gov/helping-americans/loans",
-   "https://sfyl.ifas.ufl.edu/volusia/housing-and-finance"
-  ]
- }
 ]
